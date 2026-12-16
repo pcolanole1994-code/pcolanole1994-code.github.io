@@ -36,25 +36,29 @@
 .mast h1 a{color:#000;text-decoration:none}
 .mast h1 img.logo{display:block;margin:0 auto;width:100%;max-width:640px;height:auto}
 .section{font-size:13px;letter-spacing:6px;margin:2px 0 0;font-weight:bold}
-.stamp{text-align:center;font-size:14px;margin:6px 0 2px;font-weight:bold}
-.xf{text-align:center;font-size:13px;margin:0 0 4px}.xf a{color:#782F40;text-decoration:underline}.xf a:hover{color:#000}
-nav{text-align:center;font-size:15px;margin:4px 0 12px;padding-bottom:8px;border-bottom:1px solid #000}
+.tagline{margin:6px 0 2px;font-size:14px;color:#222;font-style:italic;text-wrap:balance}.tagline .tb{display:none}
+.stamp{text-align:center;font-size:12px;margin:5px 0 4px;color:#666;font-weight:normal}.stamp a{color:#782F40;text-decoration:underline}.stamp a:hover{color:#000}.stamp .dot{padding:0 3px}
+nav{text-align:center;font-size:15px;margin:4px 0 12px;padding:7px 0 7px;border-bottom:1px solid #000;position:sticky;top:0;z-index:50;background:#fff}
 nav a{color:#000;text-decoration:none;padding:0 8px}nav a:hover{background:#000;color:#fff}
 nav b{padding:0 8px;background:#000;color:#fff}
 .banner{text-align:center;margin:14px 0 6px}
 .banner a{display:block;color:#782F40;font-family:Georgia,"Times New Roman",serif;font-weight:900;font-size:clamp(26px,5.4vw,52px);line-height:1.05;text-decoration:none;text-transform:uppercase}
 .banner a:hover{text-decoration:underline}
+.banner .bt{font-size:16px;line-height:1.35;margin:8px auto 0;max-width:760px;color:#222}.banner .bt a.rb{display:inline;font-size:14px;font-weight:bold;text-transform:none;line-height:inherit;color:#782F40;text-decoration:underline;white-space:nowrap}.banner .bt a.rb:hover{color:#000}
 .banner .src{font-size:13px;color:#000;margin-top:6px}
 .cols{display:grid;grid-template-columns:repeat(3,1fr);gap:0 26px;border-top:2px solid #000;margin-top:12px;padding-top:10px}
 @media(max-width:800px){.cols{grid-template-columns:1fr}}
 .col .item{margin:0 0 12px}.col a.h{display:inline;color:#782F40;font-weight:bold;text-decoration:none;font-size:15px}
 .col a.h:hover{color:#000;text-decoration:underline}
+.col .tz{display:block;font-size:13px;color:#555;line-height:1.3;margin:1px 0 1px}
 .col .m{display:block;font-weight:normal;font-size:12px;color:#444}
-.col .m a{color:#444}
+.col .m a{color:#444}.nw{white-space:nowrap}
 .datebar{background:#CEB888 url(patch.png) repeat-x left center;background-size:32px 32px;font-family:Georgia,"Times New Roman",serif;font-size:17px;font-weight:900;letter-spacing:2px;text-transform:uppercase;padding:4px 10px;margin:26px 0 0}
 .datebar span{display:inline-block;background:#fff;color:#000;border:2px solid #782F40;padding:1px 10px}
 .datebar.sub{font-size:15px;margin:22px 0 0}
-.tag{font-size:11px;font-weight:bold;letter-spacing:1px;text-transform:uppercase}
+.tag{font-size:11px;font-weight:bold;letter-spacing:1px;text-transform:uppercase;color:#782F40}
+.datebar i{font-style:normal}.datebar .short{display:none}
+.entry,#top{scroll-margin-top:48px}
 h2.sec{font-family:Georgia,"Times New Roman",serif;font-size:20px;border-top:3px solid #000;border-bottom:1px solid #000;margin:28px 0 14px;padding:4px 0;text-transform:uppercase;letter-spacing:2px}
 .entry{border-bottom:1px solid #000;padding:14px 0 12px}
 .entry h3{font-family:Georgia,"Times New Roman",serif;font-size:21px;line-height:1.15;margin:0 0 4px}
@@ -75,74 +79,76 @@ h2.sec{font-family:Georgia,"Times New Roman",serif;font-size:20px;border-top:3px
 a{color:#000}
 .banner .src a{display:inline;font-size:13px;font-weight:normal;text-transform:none;line-height:inherit;color:#782F40;text-decoration:underline}
 .totop{text-align:right;font-size:13px;margin-top:6px}.totop a{color:#782F40;font-weight:bold;text-decoration:none}
-html{scroll-behavior:smooth}
+html{scroll-behavior:smooth;scroll-padding-top:48px}
 .about{max-width:720px;margin:24px auto;font-size:17px;line-height:1.5}
 .about p{margin:0 0 14px}
 @media(max-width:520px){nav{font-size:13px}nav a,nav b{padding:0 5px}}@media(max-width:420px){nav{font-size:12px;letter-spacing:0;white-space:nowrap}nav .s{display:none}nav a,nav b{padding:0 5px}}@media(max-width:380px){nav{font-size:11px}nav a,nav b{padding:0 3px}}
+@media(max-width:600px){.datebar{font-size:13px;letter-spacing:1px;padding:3px 6px;margin:16px 0 0}.datebar.sub{font-size:13px;margin:16px 0 0}.datebar span{padding:0 7px;border-width:2px;white-space:nowrap}.datebar .full{display:none}.datebar .short{display:inline}
+.tagline{font-size:13px;margin:5px 0 1px}.tagline .tb{display:inline}.stamp .onx{display:none}.stamp{font-size:11px}.banner .bt{font-size:15px}}
+@media(max-width:420px){.wrap{padding:8px 10px 24px}.stamp{font-size:11px}}
 </style></head><body id="top"><div class="wrap">
-<div class="mast"><h1><a href="index.html"><img class="logo" src="logo.png" alt="Noles Daily"></a></h1></div>
-<div class="stamp">Last updated: December 15, 2026 at 6:03 PM CT</div>
-<div class="xf"><a href="https://x.com/nolesdaily" target="_blank" rel="noopener">Follow @nolesdaily on X</a></div>
+<div class="mast"><h1><a href="index.html"><img class="logo" src="logo.png" alt="Noles Daily"></a></h1><p class="tagline">Every FSU analysis show and podcast, summarized.<br class="tb"> Updated every 30 minutes.</p></div>
+<div class="stamp">Last updated: December 15, 2026 at 6:04 PM CT <span class="dot">&middot;</span> <a href="https://x.com/nolesdaily" target="_blank" rel="noopener">Follow @nolesdaily<span class="onx"> on X</span></a></div>
 <nav><b>FOOTBALL</b> <span class="s">|</span> <a href="basketball.html">BASKETBALL</a> <span class="s">|</span> <a href="baseball.html">BASEBALL</a> <span class="s">|</span> <a href="archive.html">ARCHIVE</a> <span class="s">|</span> <a href="about.html">ABOUT</a></nav>
-<div class="banner"><a href="#v-fk4VH7QDetk">SCHUMANN&#x27;S STAFF TAKES SHAPE: WIGGINS TO WR, STONE TO TE, KOBIE JONES AT NICKEL</a><div class="src">Noles247 &middot; Dec 14, 2026 9:02 PM CT &middot; <a href="https://www.youtube.com/watch?v=fk4VH7QDetk" target="_blank" rel="noopener">watch the video</a></div></div>
-<div class="datebar"><span>TODAY — Tuesday, December 15</span></div>
+<div class="banner"><a href="#v-fk4VH7QDetk">SCHUMANN&#x27;S STAFF TAKES SHAPE: WIGGINS TO WR, STONE TO TE, KOBIE JONES AT NICKEL</a><div class="bt">A live Noles247 panel gives its first breakdown of Glenn Schumann&#x27;s nearly complete staff. <a class="rb" href="#v-fk4VH7QDetk">Read the breakdown &rarr;</a></div><div class="src">Noles247 &middot; Dec 14, 2026 9:02 PM CT &middot; <a href="https://www.youtube.com/watch?v=fk4VH7QDetk" target="_blank" rel="noopener">watch the video</a></div></div>
+<div class="datebar"><span><i class="full">TODAY — Tuesday, December 15</i><i class="short">TODAY · DEC 15</i></span></div>
 <div class="cols" style="margin-top:0">
 <div class="col">
-<div class="item"><a class="h" href="#v-1sIMxNMCJMY">FSU&#x27;s Top 4 Transfer Portal QBs | Who Should Schumann Land?</a><span class="m">TRIALS to TRIUMPH &middot; Dec 15, 2026 2:30 PM CT &middot; <a href="https://www.youtube.com/watch?v=1sIMxNMCJMY" target="_blank" rel="noopener">video</a></span></div>
-<div class="item"><a class="h" href="#v-ZrswjbbmT_w">FSU Football&#x27;s new offense BY THE NUMBERS | Slade Nagle | Jeff Cameron Show</a><span class="m">Warchant TV &middot; Dec 15, 2026 2:02 PM CT &middot; <a href="https://www.youtube.com/watch?v=ZrswjbbmT_w" target="_blank" rel="noopener">video</a></span></div>
-<div class="item"><a class="h" href="#v-aViYRLeFcng">Seminole Headlines 12-15-26 | FSU Football | Glenn Schumann | Florida State Football | Warchant TV</a><span class="m">Warchant TV &middot; Dec 15, 2026 2:00 PM CT &middot; <a href="https://www.youtube.com/watch?v=aViYRLeFcng" target="_blank" rel="noopener">video</a></span></div>
+<div class="item"><a class="h" href="#v-1sIMxNMCJMY">FSU&#x27;s Top 4 Transfer Portal QBs | Who Should Schumann Land?</a><span class="tz">Freddie of TRIALS to TRIUMPH argues Florida State is a single quarterback away from contending, then weighs four portal…</span><span class="m"><span class="tag">ANALYSIS</span> &middot; 4 min read &middot; TRIALS to TRIUMPH &middot; <span class="nw">Dec 15, 2026 2:30 PM CT &middot; <a href="https://www.youtube.com/watch?v=1sIMxNMCJMY" target="_blank" rel="noopener">video</a></span></span></div>
+<div class="item"><a class="h" href="#v-ZrswjbbmT_w">FSU Football&#x27;s new offense BY THE NUMBERS | Slade Nagle | Jeff Cameron Show</a><span class="tz">Jeff Cameron and co-host Tom dig into what Florida State is getting from new offensive coordinator Slade Nagle by studying…</span><span class="m"><span class="tag">PODCAST</span> &middot; 8 min read &middot; Warchant TV &middot; <span class="nw">Dec 15, 2026 2:02 PM CT &middot; <a href="https://www.youtube.com/watch?v=ZrswjbbmT_w" target="_blank" rel="noopener">video</a></span></span></div>
+<div class="item"><a class="h" href="#v-aViYRLeFcng">Seminole Headlines 12-15-26 | FSU Football | Glenn Schumann | Florida State Football | Warchant TV</a><span class="tz">Warchant&#x27;s Seminole Headlines crew (Jeff, Ira and Corey) returns after a week off to react to Glenn Schumann&#x27;s nearly…</span><span class="m"><span class="tag">PODCAST</span> &middot; 12 min read &middot; Warchant TV &middot; <span class="nw">Dec 15, 2026 2:00 PM CT &middot; <a href="https://www.youtube.com/watch?v=aViYRLeFcng" target="_blank" rel="noopener">video</a></span></span></div>
 </div>
 <div class="col">
-<div class="item"><a class="h" href="#v-mHh6ji3cgEw">SCHUMANN’S STAFF NEARLY COMPLETE… NOW THE PORTAL QUESTIONS BEGIN! / Florida State PrimeTime LIVE 39</a><span class="m">Florida State at The Voice of College Football &middot; Dec 15, 2026 1:21 PM CT &middot; <a href="https://www.youtube.com/watch?v=mHh6ji3cgEw" target="_blank" rel="noopener">video</a></span></div>
-<div class="item"><a class="h" href="#v-BSLwRPZD80c">FSU TRENDING to Land the BEST Safety in the Transfer Portal!?</a><span class="m">TRIALS to TRIUMPH &middot; Dec 15, 2026 12:00 PM CT &middot; <a href="https://www.youtube.com/watch?v=BSLwRPZD80c" target="_blank" rel="noopener">video</a></span></div>
-<div class="item"><a class="h" href="#v-0urIPjhnSS0">What Glenn Schumann Needs From Florida State to Bring FSU Back</a><span class="m">Florida State at The Voice of College Football &middot; Dec 15, 2026 10:09 AM CT &middot; <a href="https://www.youtube.com/watch?v=0urIPjhnSS0" target="_blank" rel="noopener">video</a></span></div>
+<div class="item"><a class="h" href="#v-mHh6ji3cgEw">SCHUMANN’S STAFF NEARLY COMPLETE… NOW THE PORTAL QUESTIONS BEGIN! / Florida State PrimeTime LIVE 39</a><span class="tz">Hosts Jackson Berles and Chris Sharp (Florida State PrimeTime LIVE, episode 39) open with Jason Lopez&#x27;s basketball cameo and…</span><span class="m"><span class="tag">PODCAST</span> &middot; 11 min read &middot; Florida State at The Voice of College Football &middot; <span class="nw">Dec 15, 2026 1:21 PM CT &middot; <a href="https://www.youtube.com/watch?v=mHh6ji3cgEw" target="_blank" rel="noopener">video</a></span></span></div>
+<div class="item"><a class="h" href="#v-BSLwRPZD80c">FSU TRENDING to Land the BEST Safety in the Transfer Portal!?</a><span class="tz">The host argues FSU has a real shot at Georgia Tech safety Tay Harris, widely seen by him as the best safety in the portal…</span><span class="m"><span class="tag">ANALYSIS</span> &middot; 3 min read &middot; TRIALS to TRIUMPH &middot; <span class="nw">Dec 15, 2026 12:00 PM CT &middot; <a href="https://www.youtube.com/watch?v=BSLwRPZD80c" target="_blank" rel="noopener">video</a></span></span></div>
+<div class="item"><a class="h" href="#v-0urIPjhnSS0">What Glenn Schumann Needs From Florida State to Bring FSU Back</a><span class="tz">A roundtable reaction to Glenn Schumann&#x27;s recent On3 interview. The hosts focus on his calm demeanor, humble Alabama…</span><span class="m"><span class="tag">PODCAST</span> &middot; 3 min read &middot; Florida State at The Voice of College Football &middot; <span class="nw">Dec 15, 2026 10:09 AM CT &middot; <a href="https://www.youtube.com/watch?v=0urIPjhnSS0" target="_blank" rel="noopener">video</a></span></span></div>
 </div>
 <div class="col">
-<div class="item"><a class="h" href="#v-mPBGiM34VP8">FSU Just Impressed Me &amp; NOT ENOUGH People Are Talking About It…</a><span class="m">Double Fries No Slaw &middot; Dec 15, 2026 9:07 AM CT &middot; <a href="https://www.youtube.com/watch?v=mPBGiM34VP8" target="_blank" rel="noopener">video</a></span></div>
-<div class="item"><a class="h" href="#v-W5uS7TVrFTc">BREAKING: FSU Football Hires TE Coach Henry Stone from Houston!</a><span class="m">TRIALS to TRIUMPH &middot; Dec 15, 2026 8:38 AM CT &middot; <a href="https://www.youtube.com/watch?v=W5uS7TVrFTc" target="_blank" rel="noopener">video</a></span></div>
-<div class="item"><a class="h" href="#v-gZDg6trmaMs">FIRED UP: Norval McKenzie&#x27;s Florida State IMPACT–Coaching Hires DOMINATE Recruiting the South</a><span class="m">Locked On Seminoles &middot; Dec 15, 2026 4:00 AM CT &middot; <a href="https://www.youtube.com/watch?v=gZDg6trmaMs" target="_blank" rel="noopener">video</a></span></div>
+<div class="item"><a class="h" href="#v-mPBGiM34VP8">FSU Just Impressed Me &amp; NOT ENOUGH People Are Talking About It…</a><span class="tz">The hosts react to the newest defensive staff additions and retentions: Anwar Stewart (defensive line, from Kentucky), Corey…</span><span class="m"><span class="tag">REACTION</span> &middot; 2 min read &middot; Double Fries No Slaw &middot; <span class="nw">Dec 15, 2026 9:07 AM CT &middot; <a href="https://www.youtube.com/watch?v=mPBGiM34VP8" target="_blank" rel="noopener">video</a></span></span></div>
+<div class="item"><a class="h" href="#v-W5uS7TVrFTc">BREAKING: FSU Football Hires TE Coach Henry Stone from Houston!</a><span class="tz">A TRIALS to TRIUMPH reaction to FSU announcing Houston&#x27;s Henry Stone as tight ends coach. The host sees it as the latest…</span><span class="m"><span class="tag">REACTION</span> &middot; 2 min read &middot; TRIALS to TRIUMPH &middot; <span class="nw">Dec 15, 2026 8:38 AM CT &middot; <a href="https://www.youtube.com/watch?v=W5uS7TVrFTc" target="_blank" rel="noopener">video</a></span></span></div>
+<div class="item"><a class="h" href="#v-gZDg6trmaMs">FIRED UP: Norval McKenzie&#x27;s Florida State IMPACT–Coaching Hires DOMINATE Recruiting the South</a><span class="tz">Brian Smith breaks down running backs coach Norval McKenzie&#x27;s career and why the staff&#x27;s regional recruiting reach excites…</span><span class="m"><span class="tag">PODCAST</span> &middot; 3 min read &middot; Locked On Seminoles &middot; <span class="nw">Dec 15, 2026 4:00 AM CT &middot; <a href="https://www.youtube.com/watch?v=gZDg6trmaMs" target="_blank" rel="noopener">video</a></span></span></div>
 </div>
 </div>
-<div class="datebar"><span>YESTERDAY — Monday, December 14</span></div>
+<div class="datebar"><span><i class="full">YESTERDAY — Monday, December 14</i><i class="short">YESTERDAY · DEC 14</i></span></div>
 <div class="cols" style="margin-top:0">
 <div class="col">
-<div class="item"><a class="h" href="#v-fk4VH7QDetk">Florida State&#x27;s Coaching Staff Takes Shape | Glenn Schumann&#x27;s First Staff Breakdown</a><span class="m">Noles247 &middot; Dec 14, 2026 9:02 PM CT &middot; <a href="https://www.youtube.com/watch?v=fk4VH7QDetk" target="_blank" rel="noopener">video</a></span></div>
-<div class="item"><a class="h" href="#v-obNypG7YJwU">LEGENDARY FSU Insider SURPRISED Me &amp; Makes Seminoles SMILE!</a><span class="m">Double Fries No Slaw &middot; Dec 14, 2026 3:37 PM CT &middot; <a href="https://www.youtube.com/watch?v=obNypG7YJwU" target="_blank" rel="noopener">video</a></span></div>
-<div class="item"><a class="h" href="#v-cjTypONMZPQ">Jeff Cameron Show 12-14-26 | FSU Football | Glenn Schumann</a><span class="m">Warchant TV &middot; Dec 14, 2026 3:04 PM CT &middot; <a href="https://www.youtube.com/watch?v=cjTypONMZPQ" target="_blank" rel="noopener">video</a></span></div>
-<div class="item"><a class="h" href="#v-E2MgY7AzDeQ">FSU CHAT: Seminoles Fans SOUND OFF on Schumann&#x27;s Recruiting &amp; Staff Hires</a><span class="m">Locked On Seminoles &middot; Dec 14, 2026 3:00 PM CT &middot; <a href="https://www.youtube.com/watch?v=E2MgY7AzDeQ" target="_blank" rel="noopener">video</a></span></div>
+<div class="item"><a class="h" href="#v-fk4VH7QDetk">Florida State&#x27;s Coaching Staff Takes Shape | Glenn Schumann&#x27;s First Staff Breakdown</a><span class="tz">A live Noles247 panel gives its first breakdown of Glenn Schumann&#x27;s nearly complete staff.</span><span class="m"><span class="tag">ANALYSIS</span> &middot; 3 min read &middot; Noles247 &middot; <span class="nw">Dec 14, 2026 9:02 PM CT &middot; <a href="https://www.youtube.com/watch?v=fk4VH7QDetk" target="_blank" rel="noopener">video</a></span></span></div>
+<div class="item"><a class="h" href="#v-obNypG7YJwU">LEGENDARY FSU Insider SURPRISED Me &amp; Makes Seminoles SMILE!</a><span class="tz">TJ Pender interviews Josh Newberg about Glenn Schumann&#x27;s hire. Newberg calls Schumann the anti-Norvell on recruiting, says…</span><span class="m"><span class="tag">INTERVIEW</span> &middot; 3 min read &middot; Double Fries No Slaw &middot; <span class="nw">Dec 14, 2026 3:37 PM CT &middot; <a href="https://www.youtube.com/watch?v=obNypG7YJwU" target="_blank" rel="noopener">video</a></span></span></div>
+<div class="item"><a class="h" href="#v-cjTypONMZPQ">Jeff Cameron Show 12-14-26 | FSU Football | Glenn Schumann</a><span class="tz">Jeff Cameron&#x27;s Monday show covers the Jake Dickert (Wake Forest to Michigan) situation and the broken college football…</span><span class="m"><span class="tag">PODCAST</span> &middot; 2 min read &middot; Warchant TV &middot; <span class="nw">Dec 14, 2026 3:04 PM CT &middot; <a href="https://www.youtube.com/watch?v=cjTypONMZPQ" target="_blank" rel="noopener">video</a></span></span></div>
+<div class="item"><a class="h" href="#v-E2MgY7AzDeQ">FSU CHAT: Seminoles Fans SOUND OFF on Schumann&#x27;s Recruiting &amp; Staff Hires</a><span class="tz">A chat-format episode where Brian Smith answers fan questions on FSU&#x27;s portal quarterback options, offensive and defensive…</span><span class="m"><span class="tag">PODCAST</span> &middot; 3 min read &middot; Locked On Seminoles &middot; <span class="nw">Dec 14, 2026 3:00 PM CT &middot; <a href="https://www.youtube.com/watch?v=E2MgY7AzDeQ" target="_blank" rel="noopener">video</a></span></span></div>
 </div>
 <div class="col">
-<div class="item"><a class="h" href="#v-nhHsyK6BxU8">FSU Lands Two More Coaches | Glenn Schumann Is Building a MONSTER at Florida State!</a><span class="m">TRIALS to TRIUMPH &middot; Dec 14, 2026 1:44 PM CT &middot; <a href="https://www.youtube.com/watch?v=nhHsyK6BxU8" target="_blank" rel="noopener">video</a></span></div>
-<div class="item"><a class="h" href="#v-qUH2FaBq4Os">Trench Titans: The 2028 DL Recruiting Class Built Down South</a><span class="m">Locked On Seminoles &middot; Dec 14, 2026 11:54 AM CT &middot; <a href="https://www.youtube.com/watch?v=qUH2FaBq4Os" target="_blank" rel="noopener">video</a></span></div>
-<div class="item"><a class="h" href="#v-PG-dYnXv70g">Glenn Schumann Needs to Make THIS Hire at Florida State!</a><span class="m">TRIALS to TRIUMPH &middot; Dec 14, 2026 11:10 AM CT &middot; <a href="https://www.youtube.com/watch?v=PG-dYnXv70g" target="_blank" rel="noopener">video</a></span></div>
-<div class="item"><a class="h" href="#v-JZSdTpBphDA">Can Slade Nagle Give FSU the Offensive Turnaround It Needs &amp; Is Tavien St. Clair a Portal Option?</a><span class="m">Florida State at The Voice of College Football &middot; Dec 14, 2026 9:00 AM CT &middot; <a href="https://www.youtube.com/watch?v=JZSdTpBphDA" target="_blank" rel="noopener">video</a></span></div>
+<div class="item"><a class="h" href="#v-nhHsyK6BxU8">FSU Lands Two More Coaches | Glenn Schumann Is Building a MONSTER at Florida State!</a><span class="tz">The host reacts to two assistant-coach hires announced the same day: Kobie Jones as nickel coach and Norval McKenzie as…</span><span class="m"><span class="tag">REACTION</span> &middot; 2 min read &middot; TRIALS to TRIUMPH &middot; <span class="nw">Dec 14, 2026 1:44 PM CT &middot; <a href="https://www.youtube.com/watch?v=nhHsyK6BxU8" target="_blank" rel="noopener">video</a></span></span></div>
+<div class="item"><a class="h" href="#v-qUH2FaBq4Os">Trench Titans: The 2028 DL Recruiting Class Built Down South</a><span class="tz">Brian Smith introduces standout 2028 defensive tackles (several in the South near FSU), then answers viewer questions on the…</span><span class="m"><span class="tag">PODCAST</span> &middot; 2 min read &middot; Locked On Seminoles &middot; <span class="nw">Dec 14, 2026 11:54 AM CT &middot; <a href="https://www.youtube.com/watch?v=qUH2FaBq4Os" target="_blank" rel="noopener">video</a></span></span></div>
+<div class="item"><a class="h" href="#v-PG-dYnXv70g">Glenn Schumann Needs to Make THIS Hire at Florida State!</a><span class="tz">With running backs coach Cam Martin not being retained, the host campaigns for Tony Alford, who was reported to be out at…</span><span class="m"><span class="tag">ANALYSIS</span> &middot; 2 min read &middot; TRIALS to TRIUMPH &middot; <span class="nw">Dec 14, 2026 11:10 AM CT &middot; <a href="https://www.youtube.com/watch?v=PG-dYnXv70g" target="_blank" rel="noopener">video</a></span></span></div>
+<div class="item"><a class="h" href="#v-JZSdTpBphDA">Can Slade Nagle Give FSU the Offensive Turnaround It Needs &amp; Is Tavien St. Clair a Portal Option?</a><span class="tz">Hosts Jackson Burleson and Chris Sharp make the case for new offensive coordinator Slade Nagel, then take viewer comments on…</span><span class="m"><span class="tag">PODCAST</span> &middot; 3 min read &middot; Florida State at The Voice of College Football &middot; <span class="nw">Dec 14, 2026 9:00 AM CT &middot; <a href="https://www.youtube.com/watch?v=JZSdTpBphDA" target="_blank" rel="noopener">video</a></span></span></div>
 </div>
 <div class="col">
-<div class="item"><a class="h" href="#v-sPvQ04s_jHM">BREAKING: FSU Hires WR Coach Holmon Wiggins!</a><span class="m">TRIALS to TRIUMPH &middot; Dec 14, 2026 7:36 AM CT &middot; <a href="https://www.youtube.com/watch?v=sPvQ04s_jHM" target="_blank" rel="noopener">video</a></span></div>
-<div class="item"><a class="h" href="#v-9zluxvAmS-A">FSU Just UPGRADED &amp; It Changes EVERYTHING for the Seminoles | NEW HIRE | Glenn Schumann</a><span class="m">Double Fries No Slaw &middot; Dec 14, 2026 7:00 AM CT &middot; <a href="https://www.youtube.com/watch?v=9zluxvAmS-A" target="_blank" rel="noopener">video</a></span></div>
-<div class="item"><a class="h" href="#v-cgPUR2Tz3no">PRIORITY: Florida State BATTLES for Prince Che—Seminoles AIM for 2028 Trench Recruiting DOMINATION</a><span class="m">Locked On Seminoles &middot; Dec 14, 2026 4:00 AM CT &middot; <a href="https://www.youtube.com/watch?v=cgPUR2Tz3no" target="_blank" rel="noopener">video</a></span></div>
+<div class="item"><a class="h" href="#v-sPvQ04s_jHM">BREAKING: FSU Hires WR Coach Holmon Wiggins!</a><span class="tz">The host reacts to the report that FSU is going after Texas A&amp;M receivers coach Holmon Wiggins.</span><span class="m"><span class="tag">REACTION</span> &middot; 2 min read &middot; TRIALS to TRIUMPH &middot; <span class="nw">Dec 14, 2026 7:36 AM CT &middot; <a href="https://www.youtube.com/watch?v=sPvQ04s_jHM" target="_blank" rel="noopener">video</a></span></span></div>
+<div class="item"><a class="h" href="#v-9zluxvAmS-A">FSU Just UPGRADED &amp; It Changes EVERYTHING for the Seminoles | NEW HIRE | Glenn Schumann</a><span class="tz">A Double Fries No Slaw script-style breakdown of the reported FSU interest in Texas A&amp;M&#x27;s Holmon Wiggins as receivers coach.…</span><span class="m"><span class="tag">ANALYSIS</span> &middot; 5 min read &middot; Double Fries No Slaw &middot; <span class="nw">Dec 14, 2026 7:00 AM CT &middot; <a href="https://www.youtube.com/watch?v=9zluxvAmS-A" target="_blank" rel="noopener">video</a></span></span></div>
+<div class="item"><a class="h" href="#v-cgPUR2Tz3no">PRIORITY: Florida State BATTLES for Prince Che—Seminoles AIM for 2028 Trench Recruiting DOMINATION</a><span class="tz">Host Brian Smith uses this edited Locked On Seminoles episode to lay out what Florida State&#x27;s first full recruiting class…</span><span class="m"><span class="tag">PODCAST</span> &middot; 6 min read &middot; Locked On Seminoles &middot; <span class="nw">Dec 14, 2026 4:00 AM CT &middot; <a href="https://www.youtube.com/watch?v=cgPUR2Tz3no" target="_blank" rel="noopener">video</a></span></span></div>
 </div>
 </div>
-<div class="datebar"><span>Sunday, December 13</span></div>
+<div class="datebar"><span><i class="full">Sunday, December 13</i><i class="short">SUN · DEC 13</i></span></div>
 <div class="cols" style="margin-top:0">
 <div class="col">
-<div class="item"><a class="h" href="#v-pXiV-zi1NcE">(12/14/26) FSU adds heralded assistant | Lopez hype | portal too quiet | Wake Up Warchant</a><span class="m">Warchant TV &middot; Dec 13, 2026 11:00 PM CT &middot; <a href="https://www.youtube.com/watch?v=pXiV-zi1NcE" target="_blank" rel="noopener">video</a></span></div>
-<div class="item"><a class="h" href="#v-sGf5PAr8BhE">ELITE PULL | FSU expected to hire Holmon Wiggins as WR coach</a><span class="m">Warchant TV &middot; Dec 13, 2026 9:51 PM CT &middot; <a href="https://www.youtube.com/watch?v=sGf5PAr8BhE" target="_blank" rel="noopener">video</a></span></div>
+<div class="item"><a class="h" href="#v-pXiV-zi1NcE">(12/14/26) FSU adds heralded assistant | Lopez hype | portal too quiet | Wake Up Warchant</a><span class="tz">Wake Up Warchant for Dec. 14: the hosts review the near-complete defensive staff (Anwar Stewart official, another hire…</span><span class="m"><span class="tag">PODCAST</span> &middot; 3 min read &middot; Warchant TV &middot; <span class="nw">Dec 13, 2026 11:00 PM CT &middot; <a href="https://www.youtube.com/watch?v=pXiV-zi1NcE" target="_blank" rel="noopener">video</a></span></span></div>
+<div class="item"><a class="h" href="#v-sGf5PAr8BhE">ELITE PULL | FSU expected to hire Holmon Wiggins as WR coach</a><span class="tz">Warchant&#x27;s Aslan Hajivandi and Ira Schoffel react to the report that FSU will hire Holmon Wiggins as receivers coach. They…</span><span class="m"><span class="tag">REACTION</span> &middot; 3 min read &middot; Warchant TV &middot; <span class="nw">Dec 13, 2026 9:51 PM CT &middot; <a href="https://www.youtube.com/watch?v=sGf5PAr8BhE" target="_blank" rel="noopener">video</a></span></span></div>
 </div>
 <div class="col">
-<div class="item"><a class="h" href="#v--U4RHSOt6ks">FINALLY: Florida State RECRUITING Has a Leader—2028 Class Will Be TOP 10</a><span class="m">Locked On Seminoles &middot; Dec 13, 2026 5:10 PM CT &middot; <a href="https://www.youtube.com/watch?v=-U4RHSOt6ks" target="_blank" rel="noopener">video</a></span></div>
-<div class="item"><a class="h" href="#v-aHk7izhiZkA">FSU NEWS &amp; UPDATES Bring GOOD NEWS for Seminoles! | Coaching Staff Updates | Transfer Portal QB</a><span class="m">Double Fries No Slaw &middot; Dec 13, 2026 12:42 PM CT &middot; <a href="https://www.youtube.com/watch?v=aHk7izhiZkA" target="_blank" rel="noopener">video</a></span></div>
+<div class="item"><a class="h" href="#v--U4RHSOt6ks">FINALLY: Florida State RECRUITING Has a Leader—2028 Class Will Be TOP 10</a><span class="tz">Full livestream of Locked On Seminoles with Brian Smith. The first half is the same 2028 recruiting rundown as the Monday…</span><span class="m"><span class="tag">PODCAST</span> &middot; 4 min read &middot; Locked On Seminoles &middot; <span class="nw">Dec 13, 2026 5:10 PM CT &middot; <a href="https://www.youtube.com/watch?v=-U4RHSOt6ks" target="_blank" rel="noopener">video</a></span></span></div>
+<div class="item"><a class="h" href="#v-aHk7izhiZkA">FSU NEWS &amp; UPDATES Bring GOOD NEWS for Seminoles! | Coaching Staff Updates | Transfer Portal QB</a><span class="tz">The weekly Double Fries No Slaw Sunday show (Dec. 13) catches up on three weeks of staff announcements (Anwar Stewart, Corey…</span><span class="m"><span class="tag">PODCAST</span> &middot; 2 min read &middot; Double Fries No Slaw &middot; <span class="nw">Dec 13, 2026 12:42 PM CT &middot; <a href="https://www.youtube.com/watch?v=aHk7izhiZkA" target="_blank" rel="noopener">video</a></span></span></div>
 </div>
 <div class="col">
-<div class="item"><a class="h" href="#v-BFEdCTgQt8g">How to build back the FSU offense | Florida State portal needs | Wake Up Warchant</a><span class="m">Warchant TV &middot; Dec 13, 2026 11:01 AM CT &middot; <a href="https://www.youtube.com/watch?v=BFEdCTgQt8g" target="_blank" rel="noopener">video</a></span></div>
-<div class="item"><a class="h" href="#v-kBoOQCpPLAM">Why Chris Weinke&#x27;s Return Could Mean More Than Nostalgia</a><span class="m">Florida State at The Voice of College Football &middot; Dec 13, 2026 9:00 AM CT &middot; <a href="https://www.youtube.com/watch?v=kBoOQCpPLAM" target="_blank" rel="noopener">video</a></span></div>
+<div class="item"><a class="h" href="#v-BFEdCTgQt8g">How to build back the FSU offense | Florida State portal needs | Wake Up Warchant</a><span class="tz">On Wake Up Warchant, the hosts answer a third-and-six style hypothetical about how to spend a fixed portal budget in year…</span><span class="m"><span class="tag">PODCAST</span> &middot; 2 min read &middot; Warchant TV &middot; <span class="nw">Dec 13, 2026 11:01 AM CT &middot; <a href="https://www.youtube.com/watch?v=BFEdCTgQt8g" target="_blank" rel="noopener">video</a></span></span></div>
+<div class="item"><a class="h" href="#v-kBoOQCpPLAM">Why Chris Weinke&#x27;s Return Could Mean More Than Nostalgia</a><span class="tz">The hosts defend Chris Weinke&#x27;s return as FSU quarterbacks coach, arguing his Heisman pedigree, NFL experience and culture…</span><span class="m"><span class="tag">PODCAST</span> &middot; 2 min read &middot; Florida State at The Voice of College Football &middot; <span class="nw">Dec 13, 2026 9:00 AM CT &middot; <a href="https://www.youtube.com/watch?v=kBoOQCpPLAM" target="_blank" rel="noopener">video</a></span></span></div>
 </div>
 </div>
 <h2 class="sec">The Breakdowns &mdash; newest first</h2>
-<div class="datebar sub"><span>TODAY — Tuesday, December 15</span></div>
+<div class="datebar sub"><span><i class="full">TODAY — Tuesday, December 15</i><i class="short">TODAY · DEC 15</i></span></div>
 <div class="entry" id="v-1sIMxNMCJMY">
 <h3><a href="https://www.youtube.com/watch?v=1sIMxNMCJMY" target="_blank" rel="noopener">FSU&#x27;s Top 4 Transfer Portal QBs | Who Should Schumann Land?</a></h3>
-<div class="meta">TRIALS to TRIUMPH &middot; Dec 15, 2026 2:30 PM CT &middot; <a href="https://www.youtube.com/watch?v=1sIMxNMCJMY" target="_blank" rel="noopener">Watch on YouTube</a></div>
+<div class="meta"><span class="tag">ANALYSIS</span> &middot; 4 min read &middot; TRIALS to TRIUMPH &middot; Dec 15, 2026 2:30 PM CT &middot; <a href="https://www.youtube.com/watch?v=1sIMxNMCJMY" target="_blank" rel="noopener">Watch on YouTube</a></div>
 <p><span class="lbl">THE GIST:</span> Freddie of TRIALS to TRIUMPH argues Florida State is a single quarterback away from contending, then weighs four portal options for Glenn Schumann&#x27;s staff (Austin Mack, Avery Johnson, DJ Lagway and Marcus Stokes). He likes Stokes most, sees Lagway as a high-upside bet if QB coach Chris Weinke can develop him, and is lukewarm on Mack.</p>
 <div class="topic"><h4>Why the quarterback decides FSU&#x27;s season</h4>
 <p>The host frames QB as the missing piece for a roster he thinks is otherwise ready.</p>
@@ -183,7 +189,7 @@ html{scroll-behavior:smooth}
 <div class="totop"><a href="#top">&#9650; Back to top</a></div></div>
 <div class="entry" id="v-ZrswjbbmT_w">
 <h3><a href="https://www.youtube.com/watch?v=ZrswjbbmT_w" target="_blank" rel="noopener">FSU Football&#x27;s new offense BY THE NUMBERS | Slade Nagle | Jeff Cameron Show</a></h3>
-<div class="meta">Warchant TV &middot; Dec 15, 2026 2:02 PM CT &middot; <a href="https://www.youtube.com/watch?v=ZrswjbbmT_w" target="_blank" rel="noopener">Watch on YouTube</a></div>
+<div class="meta"><span class="tag">PODCAST</span> &middot; 8 min read &middot; Warchant TV &middot; Dec 15, 2026 2:02 PM CT &middot; <a href="https://www.youtube.com/watch?v=ZrswjbbmT_w" target="_blank" rel="noopener">Watch on YouTube</a></div>
 <p><span class="lbl">THE GIST:</span> Jeff Cameron and co-host Tom dig into what Florida State is getting from new offensive coordinator Slade Nagle by studying the Houston offense he helped build: strong efficiency and rushing numbers, a run-leaning split that matches Glenn Schumann&#x27;s Georgia roots, and a quarterback-teaching philosophy that adapts to the player. They contrast that with last season&#x27;s offense under Mike Norvell, then spend the back half on bowl-season opt-outs (revisiting FSU&#x27;s 2023 Orange Bowl), ideas for moving bowl games to early season, FSU&#x27;s 2027 schedule, and how football money props up the rest of college athletics.</p>
 <div class="topic"><h4>Houston&#x27;s offense by the numbers (where Nagle&#x27;s staff comes from)</h4>
 <p>With the defensive staff seen as settled and trusted to Schumann, the hosts say the open question is the offensive identity, and the best preview is Houston&#x27;s 2026 production under the coaches FSU just hired.</p>
@@ -231,7 +237,7 @@ html{scroll-behavior:smooth}
 <div class="totop"><a href="#top">&#9650; Back to top</a></div></div>
 <div class="entry" id="v-aViYRLeFcng">
 <h3><a href="https://www.youtube.com/watch?v=aViYRLeFcng" target="_blank" rel="noopener">Seminole Headlines 12-15-26 | FSU Football | Glenn Schumann | Florida State Football | Warchant TV</a></h3>
-<div class="meta">Warchant TV &middot; Dec 15, 2026 2:00 PM CT &middot; <a href="https://www.youtube.com/watch?v=aViYRLeFcng" target="_blank" rel="noopener">Watch on YouTube</a></div>
+<div class="meta"><span class="tag">PODCAST</span> &middot; 12 min read &middot; Warchant TV &middot; Dec 15, 2026 2:00 PM CT &middot; <a href="https://www.youtube.com/watch?v=aViYRLeFcng" target="_blank" rel="noopener">Watch on YouTube</a></div>
 <p><span class="lbl">THE GIST:</span> Warchant&#x27;s Seminole Headlines crew (Jeff, Ira and Corey) returns after a week off to react to Glenn Schumann&#x27;s nearly finished staff, which they rate as FSU&#x27;s best in about a decade. They also cover the breaking news that backup QB Malachi Marshall is entering the transfer portal, how quiet FSU&#x27;s portal departures have been so far, the quarterback names being linked to FSU, Jake Dickert&#x27;s move to Michigan, the House settlement bill (SCORE/&quot;PCSA&quot; style legislation) and salary caps, Curt Cignetti&#x27;s shots at ESPN and the playoff committee, and a long run of listener questions.</p>
 <div class="topic"><h4>Schumann&#x27;s staff: an SEC-caliber group</h4>
 <p>The hosts are thrilled with the assistants Schumann has hired so far, especially on defense, and think the staff&#x27;s resumes will help in the portal.</p>
@@ -291,7 +297,7 @@ html{scroll-behavior:smooth}
 <div class="totop"><a href="#top">&#9650; Back to top</a></div></div>
 <div class="entry" id="v-mHh6ji3cgEw">
 <h3><a href="https://www.youtube.com/watch?v=mHh6ji3cgEw" target="_blank" rel="noopener">SCHUMANN’S STAFF NEARLY COMPLETE… NOW THE PORTAL QUESTIONS BEGIN! / Florida State PrimeTime LIVE 39</a></h3>
-<div class="meta">Florida State at The Voice of College Football &middot; Dec 15, 2026 1:21 PM CT &middot; <a href="https://www.youtube.com/watch?v=mHh6ji3cgEw" target="_blank" rel="noopener">Watch on YouTube</a></div>
+<div class="meta"><span class="tag">PODCAST</span> &middot; 11 min read &middot; Florida State at The Voice of College Football &middot; Dec 15, 2026 1:21 PM CT &middot; <a href="https://www.youtube.com/watch?v=mHh6ji3cgEw" target="_blank" rel="noopener">Watch on YouTube</a></div>
 <p><span class="lbl">THE GIST:</span> Hosts Jackson Berles and Chris Sharp (Florida State PrimeTime LIVE, episode 39) open with Jason Lopez&#x27;s basketball cameo and Ashlynd Barker&#x27;s Senior Bowl invite. Then they react to Glenn Schumann&#x27;s On3 interview and Micahi Danzy&#x27;s appearance on Jordan Travis&#x27;s podcast, sort through transfer portal quarterback options (Stokes reportedly off the board, Mendoza, Hammond, Lagway, Hayes, Leavitt and others), and grade every new staff hire: Ernie Sims kept at linebackers, Norval McKenzie at running backs, Holmon Wiggins at receivers, Kobie Jones at nickels/stars and Corey Bell at quarterbacks. They close on FSU&#x27;s NFL draft drought and why they expect the defense to carry Year 1.</p>
 <div class="topic"><h4>Jason Lopez&#x27;s basketball cameo</h4>
 <p>True freshman wide receiver Jason Lopez has been getting minutes for the FSU men&#x27;s basketball team.</p>
@@ -370,7 +376,7 @@ html{scroll-behavior:smooth}
 <div class="totop"><a href="#top">&#9650; Back to top</a></div></div>
 <div class="entry" id="v-BSLwRPZD80c">
 <h3><a href="https://www.youtube.com/watch?v=BSLwRPZD80c" target="_blank" rel="noopener">FSU TRENDING to Land the BEST Safety in the Transfer Portal!?</a></h3>
-<div class="meta">TRIALS to TRIUMPH &middot; Dec 15, 2026 12:00 PM CT &middot; <a href="https://www.youtube.com/watch?v=BSLwRPZD80c" target="_blank" rel="noopener">Watch on YouTube</a></div>
+<div class="meta"><span class="tag">ANALYSIS</span> &middot; 3 min read &middot; TRIALS to TRIUMPH &middot; Dec 15, 2026 12:00 PM CT &middot; <a href="https://www.youtube.com/watch?v=BSLwRPZD80c" target="_blank" rel="noopener">Watch on YouTube</a></div>
 <p><span class="lbl">THE GIST:</span> The host argues FSU has a real shot at Georgia Tech safety Tay Harris, widely seen by him as the best safety in the portal, because Harris publicly endorsed new FSU nickel coach Kobie Jones. The rest is a spirited sales pitch aimed at Harris and a case that one elite portal signing could trigger a chain reaction for the whole roster.</p>
 <div class="topic"><h4>The trigger: Kobie Jones hire and Tay Harris&#x27;s reaction</h4>
 <p>The day before, FSU announced it was hiring Kobie Jones from Georgia Tech to coach the nickel/star position. Tay Harris, a Georgia Tech defender now in the transfer portal, reposted or reacted to the news and said Jones was &#x27;the go&#x27; (the guy), which the host reads as a strong signal of interest in FSU.</p>
@@ -396,7 +402,7 @@ html{scroll-behavior:smooth}
 <div class="totop"><a href="#top">&#9650; Back to top</a></div></div>
 <div class="entry" id="v-0urIPjhnSS0">
 <h3><a href="https://www.youtube.com/watch?v=0urIPjhnSS0" target="_blank" rel="noopener">What Glenn Schumann Needs From Florida State to Bring FSU Back</a></h3>
-<div class="meta">Florida State at The Voice of College Football &middot; Dec 15, 2026 10:09 AM CT &middot; <a href="https://www.youtube.com/watch?v=0urIPjhnSS0" target="_blank" rel="noopener">Watch on YouTube</a></div>
+<div class="meta"><span class="tag">PODCAST</span> &middot; 3 min read &middot; Florida State at The Voice of College Football &middot; Dec 15, 2026 10:09 AM CT &middot; <a href="https://www.youtube.com/watch?v=0urIPjhnSS0" target="_blank" rel="noopener">Watch on YouTube</a></div>
 <p><span class="lbl">THE GIST:</span> A roundtable reaction to Glenn Schumann&#x27;s recent On3 interview. The hosts focus on his calm demeanor, humble Alabama beginnings, his insistence on being himself rather than copying Saban or Kirby Smart, his respect for FSU&#x27;s tradition, his plan to blend high-school recruiting with portal spending, and what the interview revealed about budget expectations. A later segment (not in this clip) was planned for the staff hires.</p>
 <div class="topic"><h4>Schumann&#x27;s path from the bottom</h4>
 <p>The hosts highlight his story of starting as a graduate assistant at Alabama who would take any job: organizing playbooks, laminating and stapling play sheets and making sure the coaches&#x27; coffee pot was full. They think understanding every level of an organization will help him relate to staffers in lower roles.</p>
@@ -426,7 +432,7 @@ html{scroll-behavior:smooth}
 <div class="totop"><a href="#top">&#9650; Back to top</a></div></div>
 <div class="entry" id="v-mPBGiM34VP8">
 <h3><a href="https://www.youtube.com/watch?v=mPBGiM34VP8" target="_blank" rel="noopener">FSU Just Impressed Me &amp; NOT ENOUGH People Are Talking About It…</a></h3>
-<div class="meta">Double Fries No Slaw &middot; Dec 15, 2026 9:07 AM CT &middot; <a href="https://www.youtube.com/watch?v=mPBGiM34VP8" target="_blank" rel="noopener">Watch on YouTube</a></div>
+<div class="meta"><span class="tag">REACTION</span> &middot; 2 min read &middot; Double Fries No Slaw &middot; Dec 15, 2026 9:07 AM CT &middot; <a href="https://www.youtube.com/watch?v=mPBGiM34VP8" target="_blank" rel="noopener">Watch on YouTube</a></div>
 <p><span class="lbl">THE GIST:</span> The hosts react to the newest defensive staff additions and retentions: Anwar Stewart (defensive line, from Kentucky), Corey Bell (defensive backs, South Florida recruiting ties) and alumni Ernie Sims and Chris Weinke. Their consistent theme: these are real recruiters and developers, and several have proof of success outside the Schumann/Saban/Kirby tree.</p>
 <div class="topic"><h4>Anwar Stewart (defensive line)</h4>
 <p>One host calls it probably his favorite hire of the whole staff besides Schumann. Stewart coached seven years at his alma mater Kentucky, was once the CFL&#x27;s defensive player of the year, and recruited and developed well in the SEC while facing Florida, Tennessee, Alabama and Georgia. He is a Florida native, which helps. Kentucky fans on message boards were upset, and a Kentucky-fan friend now at FSU athletics called it an elite hire and a top-two ACC D-line coach.</p>
@@ -446,7 +452,7 @@ html{scroll-behavior:smooth}
 <div class="totop"><a href="#top">&#9650; Back to top</a></div></div>
 <div class="entry" id="v-W5uS7TVrFTc">
 <h3><a href="https://www.youtube.com/watch?v=W5uS7TVrFTc" target="_blank" rel="noopener">BREAKING: FSU Football Hires TE Coach Henry Stone from Houston!</a></h3>
-<div class="meta">TRIALS to TRIUMPH &middot; Dec 15, 2026 8:38 AM CT &middot; <a href="https://www.youtube.com/watch?v=W5uS7TVrFTc" target="_blank" rel="noopener">Watch on YouTube</a></div>
+<div class="meta"><span class="tag">REACTION</span> &middot; 2 min read &middot; TRIALS to TRIUMPH &middot; Dec 15, 2026 8:38 AM CT &middot; <a href="https://www.youtube.com/watch?v=W5uS7TVrFTc" target="_blank" rel="noopener">Watch on YouTube</a></div>
 <p><span class="lbl">THE GIST:</span> A TRIALS to TRIUMPH reaction to FSU announcing Houston&#x27;s Henry Stone as tight ends coach. The host sees it as the latest piece of an all-star staff, explains why Houston&#x27;s tight end usage matters for a new quarterback, relays an expectation of a big portal haul, and predicts a College Football Playoff run in year one.</p>
 <div class="topic"><h4>Henry Stone and the Houston pipeline</h4>
 <p>FSU announced Stone, Houston&#x27;s tight ends coach. The host jokes that FSU is &#x27;snatching everybody&#x27; from Houston: the new offensive coordinator (Slade Nagel), the offensive line coach and now the tight ends coach have all come from there.</p>
@@ -470,7 +476,7 @@ html{scroll-behavior:smooth}
 <div class="totop"><a href="#top">&#9650; Back to top</a></div></div>
 <div class="entry" id="v-gZDg6trmaMs">
 <h3><a href="https://www.youtube.com/watch?v=gZDg6trmaMs" target="_blank" rel="noopener">FIRED UP: Norval McKenzie&#x27;s Florida State IMPACT–Coaching Hires DOMINATE Recruiting the South</a></h3>
-<div class="meta">Locked On Seminoles &middot; Dec 15, 2026 4:00 AM CT &middot; <a href="https://www.youtube.com/watch?v=gZDg6trmaMs" target="_blank" rel="noopener">Watch on YouTube</a></div>
+<div class="meta"><span class="tag">PODCAST</span> &middot; 3 min read &middot; Locked On Seminoles &middot; Dec 15, 2026 4:00 AM CT &middot; <a href="https://www.youtube.com/watch?v=gZDg6trmaMs" target="_blank" rel="noopener">Watch on YouTube</a></div>
 <p><span class="lbl">THE GIST:</span> Brian Smith breaks down running backs coach Norval McKenzie&#x27;s career and why the staff&#x27;s regional recruiting reach excites him, passes along how agents and offers are driving up portal prices and slowing timelines, and closes with a look at how a spending-heavy College Football Playoff field affects FSU&#x27;s budget needs.</p>
 <div class="topic"><h4>Norval McKenzie&#x27;s background</h4>
 <p>Smith, a self-described recruiting nerd, walks through McKenzie&#x27;s path: a McEachern High (Atlanta area) product who played at Vanderbilt, coached at Hiram (Ga.) High, Vanderbilt in recruiting/graduate roles, Furman (recruiting coordinator and running backs 2011-14, then special teams and running backs), Arkansas State (running backs, then special teams coordinator), Louisville, Vanderbilt again, Georgia Tech and Virginia Tech.</p>
@@ -497,10 +503,10 @@ html{scroll-behavior:smooth}
 </div>
 <div class="foot">Summaries are original commentary; watch the full videos on YouTube</div>
 <div class="totop"><a href="#top">&#9650; Back to top</a></div></div>
-<div class="datebar sub"><span>YESTERDAY — Monday, December 14</span></div>
+<div class="datebar sub"><span><i class="full">YESTERDAY — Monday, December 14</i><i class="short">YESTERDAY · DEC 14</i></span></div>
 <div class="entry" id="v-fk4VH7QDetk">
 <h3><a href="https://www.youtube.com/watch?v=fk4VH7QDetk" target="_blank" rel="noopener">Florida State&#x27;s Coaching Staff Takes Shape | Glenn Schumann&#x27;s First Staff Breakdown</a></h3>
-<div class="meta">Noles247 &middot; Dec 14, 2026 9:02 PM CT &middot; <a href="https://www.youtube.com/watch?v=fk4VH7QDetk" target="_blank" rel="noopener">Watch on YouTube</a></div>
+<div class="meta"><span class="tag">ANALYSIS</span> &middot; 3 min read &middot; Noles247 &middot; Dec 14, 2026 9:02 PM CT &middot; <a href="https://www.youtube.com/watch?v=fk4VH7QDetk" target="_blank" rel="noopener">Watch on YouTube</a></div>
 <p><span class="lbl">THE GIST:</span> A live Noles247 panel gives its first breakdown of Glenn Schumann&#x27;s nearly complete staff. They rate the hiring process as professional and quick, defend the Norval McKenzie hire after parting with Cam Martin, praise Anwar Stewart and Anwar-Nagel-Wiggins-type hires, flag what to watch (defensive scheme, a tight ends coach, portal approach), and close with a basketball take on the Texas A&amp;M loss.</p>
 <div class="topic"><h4>The staff is basically done</h4>
 <p>Three more hires since the last show and maybe one spot (tight end) left. The panel says the process felt professional and quick, like someone who had thought about what he would do as head coach. Kobie Jones (nickel/third secondary role) was the only on-field hire this cycle that was not on their radar beforehand.</p>
@@ -531,7 +537,7 @@ html{scroll-behavior:smooth}
 <div class="totop"><a href="#top">&#9650; Back to top</a></div></div>
 <div class="entry" id="v-obNypG7YJwU">
 <h3><a href="https://www.youtube.com/watch?v=obNypG7YJwU" target="_blank" rel="noopener">LEGENDARY FSU Insider SURPRISED Me &amp; Makes Seminoles SMILE!</a></h3>
-<div class="meta">Double Fries No Slaw &middot; Dec 14, 2026 3:37 PM CT &middot; <a href="https://www.youtube.com/watch?v=obNypG7YJwU" target="_blank" rel="noopener">Watch on YouTube</a></div>
+<div class="meta"><span class="tag">INTERVIEW</span> &middot; 3 min read &middot; Double Fries No Slaw &middot; Dec 14, 2026 3:37 PM CT &middot; <a href="https://www.youtube.com/watch?v=obNypG7YJwU" target="_blank" rel="noopener">Watch on YouTube</a></div>
 <p><span class="lbl">THE GIST:</span> TJ Pender interviews Josh Newberg about Glenn Schumann&#x27;s hire. Newberg calls Schumann the anti-Norvell on recruiting, says hiring off the Saban tree is a gamble, argues Norvell&#x27;s recruiting foundation was flawed, previews the January portal (quarterback options such as Marcus Stokes), and sets year-one expectations at around eight wins.</p>
 <div class="topic"><h4>Schumann as &#x27;anti-Norvell&#x27; on recruiting</h4>
 <p>Pender notes the staff hires (Corey Bell, Uzo-Diribe, Wiggins, Kobie Jones) lean heavily toward recruiting. Newberg agrees, saying the Wiggins and Jones hires check the boxes he looks for: work ethic, urgency, and identifying and offering top players early, which were blind spots for Norvell.</p>
@@ -563,7 +569,7 @@ html{scroll-behavior:smooth}
 <div class="totop"><a href="#top">&#9650; Back to top</a></div></div>
 <div class="entry" id="v-cjTypONMZPQ">
 <h3><a href="https://www.youtube.com/watch?v=cjTypONMZPQ" target="_blank" rel="noopener">Jeff Cameron Show 12-14-26 | FSU Football | Glenn Schumann</a></h3>
-<div class="meta">Warchant TV &middot; Dec 14, 2026 3:04 PM CT &middot; <a href="https://www.youtube.com/watch?v=cjTypONMZPQ" target="_blank" rel="noopener">Watch on YouTube</a></div>
+<div class="meta"><span class="tag">PODCAST</span> &middot; 2 min read &middot; Warchant TV &middot; Dec 14, 2026 3:04 PM CT &middot; <a href="https://www.youtube.com/watch?v=cjTypONMZPQ" target="_blank" rel="noopener">Watch on YouTube</a></div>
 <p><span class="lbl">THE GIST:</span> Jeff Cameron&#x27;s Monday show covers the Jake Dickert (Wake Forest to Michigan) situation and the broken college football calendar, a recap of FSU basketball&#x27;s win over Dayton and loss at Texas A&amp;M, praise for Schumann&#x27;s early staff-building, recruiting&#x27;s return to importance, and how Schumann must dent Miami&#x27;s and Georgia&#x27;s recruiting grip.</p>
 <div class="topic"><h4>Jake Dickert leaving Wake Forest, and the calendar</h4>
 <p>Cameron says college football is doing things backwards versus every other sport and agrees with a Warchant column calling for calendar changes. He argues head coaches are put in an impossible position and often resort to lies of omission, with real trouble coming when a coach flatly denies a job he already has. Dickert could not win with Wake&#x27;s athletic director, who was right to tell him to leave once he took the Michigan job.</p>
@@ -587,7 +593,7 @@ html{scroll-behavior:smooth}
 <div class="totop"><a href="#top">&#9650; Back to top</a></div></div>
 <div class="entry" id="v-E2MgY7AzDeQ">
 <h3><a href="https://www.youtube.com/watch?v=E2MgY7AzDeQ" target="_blank" rel="noopener">FSU CHAT: Seminoles Fans SOUND OFF on Schumann&#x27;s Recruiting &amp; Staff Hires</a></h3>
-<div class="meta">Locked On Seminoles &middot; Dec 14, 2026 3:00 PM CT &middot; <a href="https://www.youtube.com/watch?v=E2MgY7AzDeQ" target="_blank" rel="noopener">Watch on YouTube</a></div>
+<div class="meta"><span class="tag">PODCAST</span> &middot; 3 min read &middot; Locked On Seminoles &middot; Dec 14, 2026 3:00 PM CT &middot; <a href="https://www.youtube.com/watch?v=E2MgY7AzDeQ" target="_blank" rel="noopener">Watch on YouTube</a></div>
 <p><span class="lbl">THE GIST:</span> A chat-format episode where Brian Smith answers fan questions on FSU&#x27;s portal quarterback options, offensive and defensive line needs, South Florida recruiting, Schumann&#x27;s first-year ceiling and general roster building. His recurring theme: don&#x27;t overpay, get a quarterback who can play, fix the trenches, and trust the staff.</p>
 <div class="topic"><h4>Recruiting environment and South Florida</h4>
 <p>Smith agrees that big visits (including Miami at home next year) can help land top players and says he wants to see strong game-day atmospheres, a full Doak and staff chemistry. He says FSU must recruit South Florida again, listing past stars (Snoop Minnis, Dalvin Cook, Devonta Freeman, Kelvin Benjamin).</p>
@@ -620,7 +626,7 @@ html{scroll-behavior:smooth}
 <div class="totop"><a href="#top">&#9650; Back to top</a></div></div>
 <div class="entry" id="v-nhHsyK6BxU8">
 <h3><a href="https://www.youtube.com/watch?v=nhHsyK6BxU8" target="_blank" rel="noopener">FSU Lands Two More Coaches | Glenn Schumann Is Building a MONSTER at Florida State!</a></h3>
-<div class="meta">TRIALS to TRIUMPH &middot; Dec 14, 2026 1:44 PM CT &middot; <a href="https://www.youtube.com/watch?v=nhHsyK6BxU8" target="_blank" rel="noopener">Watch on YouTube</a></div>
+<div class="meta"><span class="tag">REACTION</span> &middot; 2 min read &middot; TRIALS to TRIUMPH &middot; Dec 14, 2026 1:44 PM CT &middot; <a href="https://www.youtube.com/watch?v=nhHsyK6BxU8" target="_blank" rel="noopener">Watch on YouTube</a></div>
 <p><span class="lbl">THE GIST:</span> The host reacts to two assistant-coach hires announced the same day: Kobie Jones as nickel coach and Norval McKenzie as running backs coach. He lays out each coach&#x27;s background, why they fit, quotes former-player approval, hints at Tay Harris as a portal target, and predicts a playoff run.</p>
 <div class="topic"><h4>Pace of hires and overall mood</h4>
 <p>The host marvels at how fast Schumann is filling the staff, with two hires announced in a single day. He says he is convinced the program is headed for a championship-caliber run, and mocks rivals&#x27; online claims that the staff is mediocre.</p>
@@ -644,7 +650,7 @@ html{scroll-behavior:smooth}
 <div class="totop"><a href="#top">&#9650; Back to top</a></div></div>
 <div class="entry" id="v-qUH2FaBq4Os">
 <h3><a href="https://www.youtube.com/watch?v=qUH2FaBq4Os" target="_blank" rel="noopener">Trench Titans: The 2028 DL Recruiting Class Built Down South</a></h3>
-<div class="meta">Locked On Seminoles &middot; Dec 14, 2026 11:54 AM CT &middot; <a href="https://www.youtube.com/watch?v=qUH2FaBq4Os" target="_blank" rel="noopener">Watch on YouTube</a></div>
+<div class="meta"><span class="tag">PODCAST</span> &middot; 2 min read &middot; Locked On Seminoles &middot; Dec 14, 2026 11:54 AM CT &middot; <a href="https://www.youtube.com/watch?v=qUH2FaBq4Os" target="_blank" rel="noopener">Watch on YouTube</a></div>
 <p><span class="lbl">THE GIST:</span> Brian Smith introduces standout 2028 defensive tackles (several in the South near FSU), then answers viewer questions on the portal, including Texas State&#x27;s Brad Jackson as a possible FSU quarterback and how the new staff&#x27;s Georgia/Florida ties help recruiting.</p>
 <div class="topic"><h4>The 2028 defensive-tackle class</h4>
 <p>Smith says it is a strong year even by Southern standards and highlights a few players he has watched on film or live.</p>
@@ -664,7 +670,7 @@ html{scroll-behavior:smooth}
 <div class="totop"><a href="#top">&#9650; Back to top</a></div></div>
 <div class="entry" id="v-PG-dYnXv70g">
 <h3><a href="https://www.youtube.com/watch?v=PG-dYnXv70g" target="_blank" rel="noopener">Glenn Schumann Needs to Make THIS Hire at Florida State!</a></h3>
-<div class="meta">TRIALS to TRIUMPH &middot; Dec 14, 2026 11:10 AM CT &middot; <a href="https://www.youtube.com/watch?v=PG-dYnXv70g" target="_blank" rel="noopener">Watch on YouTube</a></div>
+<div class="meta"><span class="tag">ANALYSIS</span> &middot; 2 min read &middot; TRIALS to TRIUMPH &middot; Dec 14, 2026 11:10 AM CT &middot; <a href="https://www.youtube.com/watch?v=PG-dYnXv70g" target="_blank" rel="noopener">Watch on YouTube</a></div>
 <p><span class="lbl">THE GIST:</span> With running backs coach Cam Martin not being retained, the host campaigns for Tony Alford, who was reported to be out at Michigan when Jake Dickert takes over there. He argues Alford combines elite development with top-tier recruiting and Florida ties, and fits Slade Nagel&#x27;s run-heavy offense.</p>
 <div class="topic"><h4>The vacancy and the candidate</h4>
 <p>After it became clear that Cam Martin would not be kept, FSU needs a running backs coach. National news broke that Michigan would not retain Tony Alford under its incoming head coach. The host says he is not the decision-maker, just a YouTuber, but he would love Alford.</p>
@@ -687,7 +693,7 @@ html{scroll-behavior:smooth}
 <div class="totop"><a href="#top">&#9650; Back to top</a></div></div>
 <div class="entry" id="v-JZSdTpBphDA">
 <h3><a href="https://www.youtube.com/watch?v=JZSdTpBphDA" target="_blank" rel="noopener">Can Slade Nagle Give FSU the Offensive Turnaround It Needs &amp; Is Tavien St. Clair a Portal Option?</a></h3>
-<div class="meta">Florida State at The Voice of College Football &middot; Dec 14, 2026 9:00 AM CT &middot; <a href="https://www.youtube.com/watch?v=JZSdTpBphDA" target="_blank" rel="noopener">Watch on YouTube</a></div>
+<div class="meta"><span class="tag">PODCAST</span> &middot; 3 min read &middot; Florida State at The Voice of College Football &middot; Dec 14, 2026 9:00 AM CT &middot; <a href="https://www.youtube.com/watch?v=JZSdTpBphDA" target="_blank" rel="noopener">Watch on YouTube</a></div>
 <p><span class="lbl">THE GIST:</span> Hosts Jackson Burleson and Chris Sharp make the case for new offensive coordinator Slade Nagel, then take viewer comments on receiver needs, whether recruiting stars matter, and whether Ohio State&#x27;s Tavien St. Clair should be a portal target (they lean developmental, not a main target).</p>
 <div class="topic"><h4>Why Slade Nagel is a good hire</h4>
 <p>The hosts like that Nagel turned around offenses at both Tulane and Houston, programs without powerhouse expectations. Houston was among the worst Big 12 offenses before he arrived and became one of the nation&#x27;s best, finishing top 10 nationally in yards per game while gaining over 200 more yards per game within two seasons. One host, who covered Houston at Texas last year, says the Cougars were expected to contend for a Big 12 title and still finished 9-3 and ranked in the top 25.</p>
@@ -719,7 +725,7 @@ html{scroll-behavior:smooth}
 <div class="totop"><a href="#top">&#9650; Back to top</a></div></div>
 <div class="entry" id="v-sPvQ04s_jHM">
 <h3><a href="https://www.youtube.com/watch?v=sPvQ04s_jHM" target="_blank" rel="noopener">BREAKING: FSU Hires WR Coach Holmon Wiggins!</a></h3>
-<div class="meta">TRIALS to TRIUMPH &middot; Dec 14, 2026 7:36 AM CT &middot; <a href="https://www.youtube.com/watch?v=sPvQ04s_jHM" target="_blank" rel="noopener">Watch on YouTube</a></div>
+<div class="meta"><span class="tag">REACTION</span> &middot; 2 min read &middot; TRIALS to TRIUMPH &middot; Dec 14, 2026 7:36 AM CT &middot; <a href="https://www.youtube.com/watch?v=sPvQ04s_jHM" target="_blank" rel="noopener">Watch on YouTube</a></div>
 <p><span class="lbl">THE GIST:</span> The host reacts to the report that FSU is going after Texas A&amp;M receivers coach Holmon Wiggins. He sees it as potentially the most important hire after quarterback, because a strong receivers coach could attract the QB, develop current receivers and bring SEC recruiting ties to Florida.</p>
 <div class="topic"><h4>The report</h4>
 <p>Citing CBS Sports&#x27; Matt Zenitz, FSU is targeting Wiggins, currently at Texas A&amp;M, to become its receivers coach. As of recording nothing was official; the host acknowledges reports call it close to a done deal but notes anything can change until it is signed.</p>
@@ -742,7 +748,7 @@ html{scroll-behavior:smooth}
 <div class="totop"><a href="#top">&#9650; Back to top</a></div></div>
 <div class="entry" id="v-9zluxvAmS-A">
 <h3><a href="https://www.youtube.com/watch?v=9zluxvAmS-A" target="_blank" rel="noopener">FSU Just UPGRADED &amp; It Changes EVERYTHING for the Seminoles | NEW HIRE | Glenn Schumann</a></h3>
-<div class="meta">Double Fries No Slaw &middot; Dec 14, 2026 7:00 AM CT &middot; <a href="https://www.youtube.com/watch?v=9zluxvAmS-A" target="_blank" rel="noopener">Watch on YouTube</a></div>
+<div class="meta"><span class="tag">ANALYSIS</span> &middot; 5 min read &middot; Double Fries No Slaw &middot; Dec 14, 2026 7:00 AM CT &middot; <a href="https://www.youtube.com/watch?v=9zluxvAmS-A" target="_blank" rel="noopener">Watch on YouTube</a></div>
 <p><span class="lbl">THE GIST:</span> A Double Fries No Slaw script-style breakdown of the reported FSU interest in Texas A&amp;M&#x27;s Holmon Wiggins as receivers coach. The host admits Wiggins struggled as a first-year play-caller but argues the hire is smart: Wiggins is an elite receivers coach and closer on the recruiting trail, FSU&#x27;s receiver room has real pieces, and the hire fits Schumann&#x27;s pattern of landing coaches with something to prove.</p>
 <div class="topic"><h4>The irony and the report</h4>
 <p>Texas A&amp;M recently hired Mike Norvell, whom FSU fired on Nov. 1 with a buyout of roughly $50 million, as an offensive coordinator under Mike Elko, replacing Wiggins in that role. Now FSU is reportedly after Wiggins. Citing CBS Sports&#x27; Matt Zenitz, the host notes Wiggins was A&amp;M&#x27;s offensive coordinator this season and previously coached receivers at A&amp;M and Alabama.</p>
@@ -772,7 +778,7 @@ html{scroll-behavior:smooth}
 <div class="totop"><a href="#top">&#9650; Back to top</a></div></div>
 <div class="entry" id="v-cgPUR2Tz3no">
 <h3><a href="https://www.youtube.com/watch?v=cgPUR2Tz3no" target="_blank" rel="noopener">PRIORITY: Florida State BATTLES for Prince Che—Seminoles AIM for 2028 Trench Recruiting DOMINATION</a></h3>
-<div class="meta">Locked On Seminoles &middot; Dec 14, 2026 4:00 AM CT &middot; <a href="https://www.youtube.com/watch?v=cgPUR2Tz3no" target="_blank" rel="noopener">Watch on YouTube</a></div>
+<div class="meta"><span class="tag">PODCAST</span> &middot; 6 min read &middot; Locked On Seminoles &middot; Dec 14, 2026 4:00 AM CT &middot; <a href="https://www.youtube.com/watch?v=cgPUR2Tz3no" target="_blank" rel="noopener">Watch on YouTube</a></div>
 <p><span class="lbl">THE GIST:</span> Host Brian Smith uses this edited Locked On Seminoles episode to lay out what Florida State&#x27;s first full recruiting class under Glenn Schumann (2028) needs: winning back the I-10 corridor, starting with five-star DL Prince Che of Thomas County Central; signing six or seven linemen on each side of the ball; and a quarterback plan that blends the portal with high school recruiting. He predicts a top 7-10 class for 2028 and a top-three class for 2029.</p>
 <div class="topic"><h4>Prince Che and the I-10 corridor</h4>
 <p>Smith calls Thomasville (Ga.) Thomas County Central DL Prince Che the most important 2028 target for FSU because of his talent and because he plays about an hour from Doak Campbell Stadium.</p>
@@ -806,10 +812,10 @@ html{scroll-behavior:smooth}
 </div>
 <div class="foot">Summaries are original commentary; watch the full videos on YouTube</div>
 <div class="totop"><a href="#top">&#9650; Back to top</a></div></div>
-<div class="datebar sub"><span>Sunday, December 13</span></div>
+<div class="datebar sub"><span><i class="full">Sunday, December 13</i><i class="short">SUN · DEC 13</i></span></div>
 <div class="entry" id="v-pXiV-zi1NcE">
 <h3><a href="https://www.youtube.com/watch?v=pXiV-zi1NcE" target="_blank" rel="noopener">(12/14/26) FSU adds heralded assistant | Lopez hype | portal too quiet | Wake Up Warchant</a></h3>
-<div class="meta">Warchant TV &middot; Dec 13, 2026 11:00 PM CT &middot; <a href="https://www.youtube.com/watch?v=pXiV-zi1NcE" target="_blank" rel="noopener">Watch on YouTube</a></div>
+<div class="meta"><span class="tag">PODCAST</span> &middot; 3 min read &middot; Warchant TV &middot; Dec 13, 2026 11:00 PM CT &middot; <a href="https://www.youtube.com/watch?v=pXiV-zi1NcE" target="_blank" rel="noopener">Watch on YouTube</a></div>
 <p><span class="lbl">THE GIST:</span> Wake Up Warchant for Dec. 14: the hosts review the near-complete defensive staff (Anwar Stewart official, another hire imminent), argue the real dominoes are a general manager and a quarterback, praise two-sport freshman Jason Lopez (now starting at point guard for the basketball team) and rant about Jake Dickert leaving Wake Forest before its playoff game.</p>
 <div class="topic"><h4>Defensive staff: Anwar Stewart and an imminent hire</h4>
 <p>Stewart is official as defensive line coach (CFL background, Kentucky alum; he said in the release he grew up attending Bobby Bowden camps in Tallahassee). The hosts treat the defensive staff as nearly complete and also cover a heralded assistant addition tied to Florida recruiting ties (FIU, FAU, UCF, Florida), with one host noting the experience gives FSU a coach who can also recruit.</p>
@@ -836,7 +842,7 @@ html{scroll-behavior:smooth}
 <div class="totop"><a href="#top">&#9650; Back to top</a></div></div>
 <div class="entry" id="v-sGf5PAr8BhE">
 <h3><a href="https://www.youtube.com/watch?v=sGf5PAr8BhE" target="_blank" rel="noopener">ELITE PULL | FSU expected to hire Holmon Wiggins as WR coach</a></h3>
-<div class="meta">Warchant TV &middot; Dec 13, 2026 9:51 PM CT &middot; <a href="https://www.youtube.com/watch?v=sGf5PAr8BhE" target="_blank" rel="noopener">Watch on YouTube</a></div>
+<div class="meta"><span class="tag">REACTION</span> &middot; 3 min read &middot; Warchant TV &middot; Dec 13, 2026 9:51 PM CT &middot; <a href="https://www.youtube.com/watch?v=sGf5PAr8BhE" target="_blank" rel="noopener">Watch on YouTube</a></div>
 <p><span class="lbl">THE GIST:</span> Warchant&#x27;s Aslan Hajivandi and Ira Schoffel react to the report that FSU will hire Holmon Wiggins as receivers coach. They call him a major get, discuss the pay jump over past FSU receivers coaches, what Wiggins&#x27;s Alabama pedigree says about Schumann&#x27;s network, and why FSU may still have to overpay in the portal in year one.</p>
 <div class="topic"><h4>The hire and how it fits the staff-building waves</h4>
 <p>Aslan says Wiggins fills one of the open offensive spots (running backs, tight ends, receivers had been open). He sees two waves of hires: the strongest group (Guerrieri, Uzo-Diribe, Nagel and Norvell McKenzie to a lesser degree) and a second bucket he puts Chris Weinke and Corey Bell in.</p>
@@ -865,7 +871,7 @@ html{scroll-behavior:smooth}
 <div class="totop"><a href="#top">&#9650; Back to top</a></div></div>
 <div class="entry" id="v--U4RHSOt6ks">
 <h3><a href="https://www.youtube.com/watch?v=-U4RHSOt6ks" target="_blank" rel="noopener">FINALLY: Florida State RECRUITING Has a Leader—2028 Class Will Be TOP 10</a></h3>
-<div class="meta">Locked On Seminoles &middot; Dec 13, 2026 5:10 PM CT &middot; <a href="https://www.youtube.com/watch?v=-U4RHSOt6ks" target="_blank" rel="noopener">Watch on YouTube</a></div>
+<div class="meta"><span class="tag">PODCAST</span> &middot; 4 min read &middot; Locked On Seminoles &middot; Dec 13, 2026 5:10 PM CT &middot; <a href="https://www.youtube.com/watch?v=-U4RHSOt6ks" target="_blank" rel="noopener">Watch on YouTube</a></div>
 <p><span class="lbl">THE GIST:</span> Full livestream of Locked On Seminoles with Brian Smith. The first half is the same 2028 recruiting rundown as the Monday episode (Prince Che, line signing targets, QB portal strategy); the second half is a long live chat covering portal quarterbacks (Austin Mack, Marcus Stokes, Blake Baker and others), Tommy Castellanos&#x27; improvement elsewhere, the salary-cap debate, and Smith&#x27;s prediction of eight or nine wins in Schumann&#x27;s first season.</p>
 <div class="topic"><h4>First half: 2028 recruiting rundown</h4>
 <p>This repeats the edited episode: Smith calls Thomas County Central five-star DL Prince Che (No. 2 DL, No. 10 overall per Rivals industry rankings) FSU&#x27;s most important 2028 target, says Schumann is personally recruiting him though Georgia is expected to win out, and sets targets of about seven OL and seven DL (five minimum each).</p>
@@ -894,7 +900,7 @@ html{scroll-behavior:smooth}
 <div class="totop"><a href="#top">&#9650; Back to top</a></div></div>
 <div class="entry" id="v-aHk7izhiZkA">
 <h3><a href="https://www.youtube.com/watch?v=aHk7izhiZkA" target="_blank" rel="noopener">FSU NEWS &amp; UPDATES Bring GOOD NEWS for Seminoles! | Coaching Staff Updates | Transfer Portal QB</a></h3>
-<div class="meta">Double Fries No Slaw &middot; Dec 13, 2026 12:42 PM CT &middot; <a href="https://www.youtube.com/watch?v=aHk7izhiZkA" target="_blank" rel="noopener">Watch on YouTube</a></div>
+<div class="meta"><span class="tag">PODCAST</span> &middot; 2 min read &middot; Double Fries No Slaw &middot; Dec 13, 2026 12:42 PM CT &middot; <a href="https://www.youtube.com/watch?v=aHk7izhiZkA" target="_blank" rel="noopener">Watch on YouTube</a></div>
 <p><span class="lbl">THE GIST:</span> The weekly Double Fries No Slaw Sunday show (Dec. 13) catches up on three weeks of staff announcements (Anwar Stewart, Corey Bell, Odell Haggins retention, Weinke), plays a playoff props game, and closes with a &#x27;two-and-a-half-week grade&#x27; of Schumann&#x27;s start: the right emphasis on players, trenches, recruiting and accountability.</p>
 <div class="topic"><h4>Opening: Noles247&#x27;s Kobe Crawford and the pace of news</h4>
 <p>The hosts praise Noles247 reporter Kobe Crawford for a &#x27;generational run&#x27; covering the coaching change, joking he is a rising star that a national outlet could poach. They note FSU interest was low until Norvell was fired and Schumann hired.</p>
@@ -921,7 +927,7 @@ html{scroll-behavior:smooth}
 <div class="totop"><a href="#top">&#9650; Back to top</a></div></div>
 <div class="entry" id="v-BFEdCTgQt8g">
 <h3><a href="https://www.youtube.com/watch?v=BFEdCTgQt8g" target="_blank" rel="noopener">How to build back the FSU offense | Florida State portal needs | Wake Up Warchant</a></h3>
-<div class="meta">Warchant TV &middot; Dec 13, 2026 11:01 AM CT &middot; <a href="https://www.youtube.com/watch?v=BFEdCTgQt8g" target="_blank" rel="noopener">Watch on YouTube</a></div>
+<div class="meta"><span class="tag">PODCAST</span> &middot; 2 min read &middot; Warchant TV &middot; Dec 13, 2026 11:01 AM CT &middot; <a href="https://www.youtube.com/watch?v=BFEdCTgQt8g" target="_blank" rel="noopener">Watch on YouTube</a></div>
 <p><span class="lbl">THE GIST:</span> On Wake Up Warchant, the hosts answer a third-and-six style hypothetical about how to spend a fixed portal budget in year one: an All-American-level quarterback behind a patchwork line, or a solid quarterback and extra money on offensive line help. Both leaned quarterback, with caveats about the market and the line.</p>
 <div class="topic"><h4>The setup</h4>
 <p>A viewer question (a first-time asker who coaches in Birmingham) frames a fourth-quarter, six-yards-to-go situation next fall with a blitz coming. He cites Schumann&#x27;s introductory press-conference line that everything starts at the line of scrimmage, and notes that new coordinator Slade Nagel&#x27;s Houston offense converted third downs at 56%.</p>
@@ -948,7 +954,7 @@ html{scroll-behavior:smooth}
 <div class="totop"><a href="#top">&#9650; Back to top</a></div></div>
 <div class="entry" id="v-kBoOQCpPLAM">
 <h3><a href="https://www.youtube.com/watch?v=kBoOQCpPLAM" target="_blank" rel="noopener">Why Chris Weinke&#x27;s Return Could Mean More Than Nostalgia</a></h3>
-<div class="meta">Florida State at The Voice of College Football &middot; Dec 13, 2026 9:00 AM CT &middot; <a href="https://www.youtube.com/watch?v=kBoOQCpPLAM" target="_blank" rel="noopener">Watch on YouTube</a></div>
+<div class="meta"><span class="tag">PODCAST</span> &middot; 2 min read &middot; Florida State at The Voice of College Football &middot; Dec 13, 2026 9:00 AM CT &middot; <a href="https://www.youtube.com/watch?v=kBoOQCpPLAM" target="_blank" rel="noopener">Watch on YouTube</a></div>
 <p><span class="lbl">THE GIST:</span> The hosts defend Chris Weinke&#x27;s return as FSU quarterbacks coach, arguing his Heisman pedigree, NFL experience and culture value outweigh criticism from fans unimpressed by Georgia Tech&#x27;s season. They also react to Ernie Sims returning and guess he will coach inside linebackers.</p>
 <div class="topic"><h4>What Weinke brings</h4>
 <p>Hosts say his main value is an appreciation for FSU culture and credibility with recruits: a 1999 national champion and 2000 Heisman winner who can tell prospects they can do it too. He also played in the NFL and coached quarterbacks there with the Rams on Jared Goff&#x27;s staff, bringing experience with modern offenses.</p>
