@@ -28,6 +28,7 @@
 <meta name="twitter:title" content="Noles Daily - FSU Basketball Video Breakdowns">
 <meta name="twitter:description" content="FSU basketball analysis: original summaries of Florida State Seminoles basketball videos, podcasts and press conferences, updated every 30 minutes.">
 <meta name="twitter:image" content="https://nolesdaily.com/og-image.png">
+<link rel="alternate" type="application/rss+xml" title="Noles Daily" href="https://nolesdaily.com/feed.xml">
 <style>
 *{box-sizing:border-box}body{margin:0;background:#fff;color:#000;font-family:Georgia,"Times New Roman",serif;font-size:15px;line-height:1.35}
 .wrap{max-width:1100px;margin:0 auto;padding:10px 14px 30px}
@@ -130,30 +131,47 @@ html{scroll-behavior:smooth;scroll-padding-top:48px}
 @media(max-width:599px){.sitem.haspic{gap:10px}.spic{width:84px}.spic img{width:84px;height:84px}.spic figcaption{font-size:10px}}
 @media(max-width:420px){.sname{font-size:17px}.sgroup h3{font-size:16px;letter-spacing:1px}.sbg{font-size:14px}}
 .pagefoot .aidisc{font-size:12px;color:#777;margin-top:4px}
+.skip{position:absolute;left:-9999px;top:0;background:#fff;color:#782F40;padding:6px 10px;border:2px solid #782F40;font-weight:bold;z-index:100}.skip:focus{left:6px;top:6px}
+:focus-visible{outline:3px solid #782F40;outline-offset:2px}
+main{display:block}header,footer{display:block}
+.mast h1 picture{display:block}
+.jumpto{text-align:center;font-size:13px;margin:10px 0 0}.jumpto a{color:#782F40;font-weight:bold;text-decoration:none}.jumpto a:hover{color:#000;text-decoration:underline}
+.filters{margin:8px 0 0;font-size:12px}.filters .frow{display:flex;flex-wrap:wrap;gap:5px;align-items:center;justify-content:center;margin:4px 0}
+.filters .fl{font-size:11px;font-weight:bold;letter-spacing:1px;text-transform:uppercase;color:#555;margin-right:2px}
+.chip{font-family:Georgia,"Times New Roman",serif;font-size:12px;line-height:1.2;background:#fff;color:#000;border:1px solid #000;border-radius:12px;padding:2px 9px;cursor:pointer;white-space:nowrap}
+.chip:hover{border-color:#782F40;color:#782F40}.chip[aria-pressed="true"]{background:#782F40;border-color:#782F40;color:#fff}
+.filters .fnone{text-align:center;font-style:italic;color:#555;margin:6px 0 0}
+@media(max-width:600px){.filters .frow{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;-webkit-overflow-scrolling:touch;padding:2px 0 4px}.filters .fl{flex:none}}
+.share{font-size:12px;margin-top:8px;color:#555}.share a,.share button{color:#782F40;text-decoration:underline;font-size:12px;font-family:Georgia,"Times New Roman",serif;background:none;border:0;padding:0;cursor:pointer}.share a:hover,.share button:hover{color:#000}.share .s{padding:0 5px;color:#555}.share .copied{color:#555;font-style:italic;padding-left:5px}
+#breakdowns{scroll-margin-top:48px}
+.pagefoot .rss a{color:#777;text-decoration:underline}
 @media(max-width:640px){nav{font-size:14px}nav a,nav b{padding:0 6px}nav .s{padding:0 1px}}@media(max-width:520px){nav{font-size:13px}nav a,nav b{padding:0 4px}nav .s{padding:0}}nav .nb{white-space:nowrap}nav .nbr{display:none}@media(max-width:560px){nav .s{padding:0 1px}}@media(max-width:719px){nav .nbr{display:block}nav .s{display:none}}  /* 7-item nav: two lines (4 + 3) below 720px */@media(max-width:470px){nav{font-size:12px}nav .s{display:none}nav a,nav b{padding:0 4px}nav .nb{display:inline-block;margin:0 3px}}@media(max-width:380px){nav{font-size:11px}nav a,nav b{padding:0 3px}nav .nb{margin:0 3px}}@media(max-width:340px){nav{font-size:10px}nav a,nav b{padding:0 2px}nav .nb{margin:0 2px}}
 @media(max-width:600px){.datebar{font-size:13px;letter-spacing:1px;padding:3px 6px;margin:16px 0 0}.datebar.sub{font-size:13px;margin:16px 0 0}.datebar span{padding:0 7px;border-width:2px;white-space:nowrap}.datebar .full{display:none}.datebar .short{display:inline}
 .tagline{font-size:13px;margin:5px 0 1px}.tagline .tb{display:inline}.stamp .onx{display:none}.stamp{font-size:11px}.banner .bt{font-size:15px}}
 @media(max-width:420px){.wrap{padding:8px 10px 24px}.stamp{font-size:11px}}
-</style></head><body id="top"><div class="wrap">
-<div class="mast"><h1><a href="index.html"><img class="logo" src="logo.png" alt="Noles Daily"></a></h1><p class="tagline">Every FSU analysis show (20 total) and audio podcast (3), summarized.<br class="tb"> Updated every 30 minutes.</p><div class="section">BASKETBALL</div></div>
-<div class="stamp">Last updated: December 17, 2026 at 8:04 AM CT <span class="dot">&middot;</span> <a href="https://x.com/nolesdaily" target="_blank" rel="noopener">Follow @nolesdaily<span class="onx"> on X</span></a></div>
-<nav><span class="nb"><a href="index.html">FOOTBALL</a></span> <span class="s">|</span> <span class="nb"><b>BASKETBALL</b></span> <span class="s">|</span> <span class="nb"><a href="baseball.html">BASEBALL</a></span> <span class="s">|</span> <span class="nb"><a href="portal.html">PORTAL</a></span><br class="nbr"> <span class="s">|</span> <span class="nb"><a href="coaches.html">COACHES</a></span> <span class="s">|</span> <span class="nb"><a href="archive.html">ARCHIVE</a></span> <span class="s">|</span> <span class="nb"><a href="about.html">ABOUT</a></span></nav>
+</style></head><body id="top"><a class="skip" href="#main">Skip to content</a><div class="wrap">
+<header><div class="mast"><h1><a href="index.html"><picture><source srcset="logo.webp" type="image/webp"><img class="logo" src="logo.png" alt="Noles Daily" width="1228" height="282"></picture></a></h1><p class="tagline">Every FSU analysis show (20 total) and audio podcast (3), summarized.<br class="tb"> Updated every 30 minutes.</p><div class="section">BASKETBALL</div></div>
+<div class="stamp">Last updated: December 17, 2026 at 8:19 AM CT <span class="dot">&middot;</span> <a href="https://x.com/nolesdaily" target="_blank" rel="noopener">Follow @nolesdaily<span class="onx"> on X</span></a></div>
+<nav aria-label="Main"><span class="nb"><a href="index.html">FOOTBALL</a></span> <span class="s">|</span> <span class="nb"><b>BASKETBALL</b></span> <span class="s">|</span> <span class="nb"><a href="baseball.html">BASEBALL</a></span> <span class="s">|</span> <span class="nb"><a href="portal.html">PORTAL</a></span><br class="nbr"> <span class="s">|</span> <span class="nb"><a href="coaches.html">COACHES</a></span> <span class="s">|</span> <span class="nb"><a href="archive.html">ARCHIVE</a></span> <span class="s">|</span> <span class="nb"><a href="about.html">ABOUT</a></span></nav></header>
+<main id="main" tabindex="-1">
 <div class="banner"><a href="#v-Y2RmuqWGvac">FSU Basketball: Luke Loucks on win over JU, strong performance by Jasen Lopez, and more</a><div class="bt">Head coach Luke Loucks talks after FSU&#x27;s 84-71 win over Jacksonville. He&#x27;s furious about a second half where the Seminoles couldn&#x27;t get stops and… <a class="rb" href="#v-Y2RmuqWGvac">Read the breakdown &rarr;</a></div><div class="src">Noles247 &middot; Dec 16, 2026 9:03 PM CT &middot; <a href="https://www.youtube.com/watch?v=Y2RmuqWGvac" target="_blank" rel="noopener">watch the video</a></div></div>
+<p class="jumpto"><a href="#breakdowns">&darr; Jump to the breakdowns</a></p>
+<div class="filters" id="filters" hidden role="group" aria-label="Filter videos"><div class="frow" role="group" aria-label="Filter by type"><span class="fl" aria-hidden="true">Type</span><button type="button" class="chip" data-k="all" aria-pressed="true">All</button><button type="button" class="chip" data-k="tag" data-v="INTERVIEW" aria-pressed="false">INTERVIEW</button><button type="button" class="chip" data-k="tag" data-v="ANALYSIS" aria-pressed="false">ANALYSIS</button></div><div class="frow" role="group" aria-label="Filter by show"><span class="fl" aria-hidden="true">Show</span><button type="button" class="chip" data-k="ch" data-v="Noles247" aria-pressed="false">Noles247</button><button type="button" class="chip" data-k="ch" data-v="Seminoles Digest" aria-pressed="false">Seminoles Digest</button></div><p class="fnone" id="fnone" hidden>No videos match these filters.</p></div>
 <div class="datebar"><span><i class="full">YESTERDAY — Wednesday, December 16</i><i class="short">YESTERDAY · DEC 16</i></span></div>
 <div class="cols" style="margin-top:0">
 <div class="col">
-<div class="item"><a class="h" href="#v-Y2RmuqWGvac">FSU Basketball: Luke Loucks on win over JU, strong performance by Jasen Lopez, and more</a><span class="tz">Head coach Luke Loucks talks after FSU&#x27;s 84-71 win over Jacksonville. He&#x27;s furious about a second half where the Seminoles…</span><span class="m"><span class="tag">INTERVIEW</span> &middot; 7 min read &middot; Noles247 &middot; <span class="nw">Dec 16, 2026 9:03 PM CT &middot; <a href="https://www.youtube.com/watch?v=Y2RmuqWGvac" target="_blank" rel="noopener">video</a></span></span></div>
+<div class="item" data-f="1" data-tag="INTERVIEW" data-ch="Noles247"><a class="h" href="#v-Y2RmuqWGvac">FSU Basketball: Luke Loucks on win over JU, strong performance by Jasen Lopez, and more</a><span class="tz">Head coach Luke Loucks talks after FSU&#x27;s 84-71 win over Jacksonville. He&#x27;s furious about a second half where the Seminoles…</span><span class="m"><span class="tag">INTERVIEW</span> &middot; 7 min read &middot; Noles247 &middot; <span class="nw">Dec 16, 2026 9:03 PM CT &middot; <a href="https://www.youtube.com/watch?v=Y2RmuqWGvac" target="_blank" rel="noopener">video</a></span></span></div>
 </div>
 <div class="col">
-<div class="item"><a class="h" href="#v-gd-wpAR75FU">FSU Basketball: Jasen Lopez discusses his career night in his first start, balancing two sports</a><span class="tz">Freshman Jasen Lopez, who also plays for FSU football, talks about his first start at point guard in the win over…</span><span class="m"><span class="tag">INTERVIEW</span> &middot; 3 min read &middot; Noles247 &middot; <span class="nw">Dec 16, 2026 9:03 PM CT &middot; <a href="https://www.youtube.com/watch?v=gd-wpAR75FU" target="_blank" rel="noopener">video</a></span></span></div>
+<div class="item" data-f="1" data-tag="INTERVIEW" data-ch="Noles247"><a class="h" href="#v-gd-wpAR75FU">FSU Basketball: Jasen Lopez discusses his career night in his first start, balancing two sports</a><span class="tz">Freshman Jasen Lopez, who also plays for FSU football, talks about his first start at point guard in the win over…</span><span class="m"><span class="tag">INTERVIEW</span> &middot; 3 min read &middot; Noles247 &middot; <span class="nw">Dec 16, 2026 9:03 PM CT &middot; <a href="https://www.youtube.com/watch?v=gd-wpAR75FU" target="_blank" rel="noopener">video</a></span></span></div>
 </div>
 <div class="col">
-<div class="item"><a class="h" href="#v-_olrr3xqQD8">This has MAJOR implications on Florida State Basketball...</a><span class="tz">Seminoles Digest argues FSU basketball&#x27;s 8-3 record undersells the team.</span><span class="m"><span class="tag">ANALYSIS</span> &middot; 5 min read &middot; Seminoles Digest &middot; <span class="nw">Dec 16, 2026 12:21 PM CT &middot; <a href="https://www.youtube.com/watch?v=_olrr3xqQD8" target="_blank" rel="noopener">video</a></span></span></div>
+<div class="item" data-f="1" data-tag="ANALYSIS" data-ch="Seminoles Digest"><a class="h" href="#v-_olrr3xqQD8">This has MAJOR implications on Florida State Basketball...</a><span class="tz">Seminoles Digest argues FSU basketball&#x27;s 8-3 record undersells the team.</span><span class="m"><span class="tag">ANALYSIS</span> &middot; 5 min read &middot; Seminoles Digest &middot; <span class="nw">Dec 16, 2026 12:21 PM CT &middot; <a href="https://www.youtube.com/watch?v=_olrr3xqQD8" target="_blank" rel="noopener">video</a></span></span></div>
 </div>
 </div>
-<h2 class="sec">The Breakdowns &mdash; newest first</h2>
+<h2 class="sec" id="breakdowns">The Breakdowns &mdash; newest first</h2>
 <div class="datebar sub"><span><i class="full">YESTERDAY — Wednesday, December 16</i><i class="short">YESTERDAY · DEC 16</i></span></div>
-<div class="entry" id="v-Y2RmuqWGvac">
+<div class="entry" id="v-Y2RmuqWGvac" data-f="1" data-tag="INTERVIEW" data-ch="Noles247">
 <h3><a href="https://www.youtube.com/watch?v=Y2RmuqWGvac" target="_blank" rel="noopener">FSU Basketball: Luke Loucks on win over JU, strong performance by Jasen Lopez, and more</a></h3>
 <div class="meta">Men&#x27;s basketball &middot; <span class="tag">INTERVIEW</span> &middot; 7 min read &middot; Noles247 &middot; Dec 16, 2026 9:03 PM CT &middot; <a href="https://www.youtube.com/watch?v=Y2RmuqWGvac" target="_blank" rel="noopener">Watch on YouTube</a></div>
 <p><span class="lbl">THE GIST:</span> Head coach Luke Loucks talks after FSU&#x27;s 84-71 win over Jacksonville. He&#x27;s furious about a second half where the Seminoles couldn&#x27;t get stops and says that effort would get them blown out at Houston. He also raves about two-sport freshman Jasen Lopez, who started at point guard and was clearly the player of the game. Loucks explains why he benched Ponder and Bass, gives updates on Anthony Robinson and Marte, and lays out what went wrong on defense.</p>
@@ -214,8 +232,9 @@ html{scroll-behavior:smooth;scroll-padding-top:48px}
 <p><span class="lbl">TAKES:</span></p><ul class="take"><li>Loucks says the aggression has to come from all five players, not one or two.</li></ul>
 </div>
 <div class="foot">Summaries are original commentary; watch the full videos on YouTube</div>
+<div class="share"><a href="https://x.com/intent/post?text=FSU%20Basketball%3A%20Luke%20Loucks%20on%20win%20over%20JU%2C%20strong%20performance%20by%20Jasen%20Lopez%2C%20and%20more%20via%20%40nolesdaily&amp;url=https%3A%2F%2Fnolesdaily.com%2Fbasketball.html%23v-Y2RmuqWGvac" target="_blank" rel="noopener" aria-label="Share on X: FSU Basketball: Luke Loucks on win over JU, strong performance by Jasen Lopez, and more">Share on X</a><span class="s">&middot;</span><a class="cp" href="#v-Y2RmuqWGvac" data-url="https://nolesdaily.com/basketball.html#v-Y2RmuqWGvac" aria-label="Copy link to this breakdown">Copy link</a></div>
 <div class="totop"><a href="#top">&#9650; Back to top</a></div></div>
-<div class="entry" id="v-gd-wpAR75FU">
+<div class="entry" id="v-gd-wpAR75FU" data-f="1" data-tag="INTERVIEW" data-ch="Noles247">
 <h3><a href="https://www.youtube.com/watch?v=gd-wpAR75FU" target="_blank" rel="noopener">FSU Basketball: Jasen Lopez discusses his career night in his first start, balancing two sports</a></h3>
 <div class="meta">Men&#x27;s basketball &middot; <span class="tag">INTERVIEW</span> &middot; 3 min read &middot; Noles247 &middot; Dec 16, 2026 9:03 PM CT &middot; <a href="https://www.youtube.com/watch?v=gd-wpAR75FU" target="_blank" rel="noopener">Watch on YouTube</a></div>
 <p><span class="lbl">THE GIST:</span> Freshman Jasen Lopez, who also plays for FSU football, talks about his first start at point guard in the win over Jacksonville. He covers his conditioning, why he plays two sports, meeting the new football coaches, his defensive mindset, and help from injured guards Anthony Robinson and Sean.</p>
@@ -256,8 +275,9 @@ html{scroll-behavior:smooth;scroll-padding-top:48px}
 <p>Lopez says Anthony Robinson has stayed involved while injured. He calls Robinson vocal and always lifting the team, the kind of guard you want, and says it&#x27;s clear why he has had success. Sean has been supportive too, though his situation is different because of surgery. Lopez has known Sean since high school.</p>
 </div>
 <div class="foot">Summaries are original commentary; watch the full videos on YouTube</div>
+<div class="share"><a href="https://x.com/intent/post?text=FSU%20Basketball%3A%20Jasen%20Lopez%20discusses%20his%20career%20night%20in%20his%20first%20start%2C%20balancing%20two%20sports%20via%20%40nolesdaily&amp;url=https%3A%2F%2Fnolesdaily.com%2Fbasketball.html%23v-gd-wpAR75FU" target="_blank" rel="noopener" aria-label="Share on X: FSU Basketball: Jasen Lopez discusses his career night in his first start, balancing two sports">Share on X</a><span class="s">&middot;</span><a class="cp" href="#v-gd-wpAR75FU" data-url="https://nolesdaily.com/basketball.html#v-gd-wpAR75FU" aria-label="Copy link to this breakdown">Copy link</a></div>
 <div class="totop"><a href="#top">&#9650; Back to top</a></div></div>
-<div class="entry" id="v-_olrr3xqQD8">
+<div class="entry" id="v-_olrr3xqQD8" data-f="1" data-tag="ANALYSIS" data-ch="Seminoles Digest">
 <h3><a href="https://www.youtube.com/watch?v=_olrr3xqQD8" target="_blank" rel="noopener">This has MAJOR implications on Florida State Basketball...</a></h3>
 <div class="meta">Men&#x27;s basketball &middot; <span class="tag">ANALYSIS</span> &middot; 5 min read &middot; Seminoles Digest &middot; Dec 16, 2026 12:21 PM CT &middot; <a href="https://www.youtube.com/watch?v=_olrr3xqQD8" target="_blank" rel="noopener">Watch on YouTube</a></div>
 <p><span class="lbl">THE GIST:</span> Seminoles Digest argues FSU basketball&#x27;s 8-3 record undersells the team. It walks through the comeback that fell just short against Texas A&amp;M, the injuries to Anthony Robinson II and Sean Abayev, Sebastian Rancik&#x27;s breakout, Luke Loucks&#x27;s progress in year two, and the ranked opponents ahead, starting with No. 3 Houston. The host says it was recorded Dec. 14.</p>
@@ -297,6 +317,71 @@ html{scroll-behavior:smooth;scroll-padding-top:48px}
 <p><span class="lbl">TAKES:</span></p><ul class="take"><li>The host says beating Houston would make the three losses look very different, and that the ranked games will show who this team really is.</li><li>He expects a long, successful season despite the injuries.</li></ul>
 </div>
 <div class="foot">Summaries are original commentary; watch the full videos on YouTube</div>
+<div class="share"><a href="https://x.com/intent/post?text=This%20has%20MAJOR%20implications%20on%20Florida%20State%20Basketball...%20via%20%40nolesdaily&amp;url=https%3A%2F%2Fnolesdaily.com%2Fbasketball.html%23v-_olrr3xqQD8" target="_blank" rel="noopener" aria-label="Share on X: This has MAJOR implications on Florida State Basketball...">Share on X</a><span class="s">&middot;</span><a class="cp" href="#v-_olrr3xqQD8" data-url="https://nolesdaily.com/basketball.html#v-_olrr3xqQD8" aria-label="Copy link to this breakdown">Copy link</a></div>
 <div class="totop"><a href="#top">&#9650; Back to top</a></div></div>
-<div class="pagefoot">Summaries are original commentary; watch the full videos on YouTube<div class="aidisc">Summaries are AI-generated from show transcripts.</div></div>
-</div></body></html>
+</main>
+<footer class="pagefoot">Summaries are original commentary; watch the full videos on YouTube<div class="aidisc">Summaries are AI-generated from show transcripts.</div><div class="aidisc rss"><a href="feed.xml" type="application/rss+xml">RSS feed</a></div></footer>
+</div><script>
+(function(){
+  var box=document.getElementById('filters');
+  if(box){
+    box.hidden=false;
+    var tag='',ch='';
+    var chips=box.querySelectorAll('.chip');
+    function apply(){
+      var shown=0;
+      var els=document.querySelectorAll('[data-f]');
+      for(var i=0;i<els.length;i++){
+        var el=els[i];
+        var ok=(!tag||el.getAttribute('data-tag')===tag)&&(!ch||el.getAttribute('data-ch')===ch);
+        el.hidden=!ok;
+        if(ok&&el.classList.contains('item'))shown++;
+      }
+      var cols=document.querySelectorAll('.cols');
+      for(var j=0;j<cols.length;j++){
+        var vis=cols[j].querySelectorAll('.item:not([hidden])').length>0;
+        cols[j].hidden=!vis;
+        var bar=cols[j].previousElementSibling;
+        if(bar&&bar.classList.contains('datebar'))bar.hidden=!vis;
+      }
+      var subs=document.querySelectorAll('.datebar.sub');
+      for(var k=0;k<subs.length;k++){
+        var n=subs[k].nextElementSibling,any=false;
+        while(n&&n.classList.contains('entry')){if(!n.hidden)any=true;n=n.nextElementSibling;}
+        subs[k].hidden=!any;
+      }
+      for(var c=0;c<chips.length;c++){
+        var b=chips[c],kk=b.getAttribute('data-k'),on;
+        if(kk==='all')on=!tag&&!ch;else if(kk==='tag')on=tag===b.getAttribute('data-v');else on=ch===b.getAttribute('data-v');
+        b.setAttribute('aria-pressed',on?'true':'false');
+      }
+      var none=document.getElementById('fnone');if(none)none.hidden=shown>0;
+    }
+    box.addEventListener('click',function(ev){
+      var b=ev.target.closest?ev.target.closest('.chip'):null;
+      if(!b)return;
+      var kk=b.getAttribute('data-k'),vv=b.getAttribute('data-v');
+      if(kk==='all'){tag='';ch='';}
+      else if(kk==='tag'){tag=(tag===vv)?'':vv;}
+      else if(kk==='ch'){ch=(ch===vv)?'':vv;}
+      apply();
+    });
+    // If a link points at a hidden breakdown/headline, reset filters so the anchor still works.
+    window.addEventListener('hashchange',function(){
+      var id=decodeURIComponent(location.hash.slice(1));if(!id)return;
+      var t=document.getElementById(id);
+      if(t&&t.hidden&&(tag||ch)){tag='';ch='';apply();t.scrollIntoView();}
+    });
+  }
+  document.addEventListener('click',function(ev){
+    var a=ev.target.closest?ev.target.closest('a.cp'):null;
+    if(!a||!navigator.clipboard)return;
+    ev.preventDefault();
+    navigator.clipboard.writeText(a.getAttribute('data-url')).then(function(){
+      var s=document.createElement('span');s.className='copied';s.setAttribute('role','status');s.textContent='Copied';
+      a.parentNode.insertBefore(s,a.nextSibling);
+      setTimeout(function(){if(s.parentNode)s.parentNode.removeChild(s);},1800);
+    },function(){location.hash=a.getAttribute('href');});
+  });
+})();
+</script></body></html>
